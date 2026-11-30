@@ -73,7 +73,7 @@ description: What each of you owes the Iron Coin Guild, as the Stoneharbour bran
 
 ## Fenwik
 
-**Grade I** · **Owed: 829.5 GP** · 5 years 7 months of the term left
+**Grade I** · **Owed: 892 GP** · 5 years 7 months of the term left
 
 | | |
 |---|--:|
@@ -82,8 +82,8 @@ description: What each of you owes the Iron Coin Guild, as the Stoneharbour bran
 | advance for rolling pin (Ch. 8: Kin) | +1 GP |
 | Lost equipment - Session 8 (Ch. 8: Kin) | +3 GP |
 | Contract paid: Margit Farrow, the Ropewalks tannery (Ch. 8: Kin) | −8 GP |
-| Training, your share (50%) | +137.5 GP |
-| **Owed** | **829.5 GP** |
+| Training, your share (50%) | +200 GP |
+| **Owed** | **892 GP** |
 
 ## Skylar
 
