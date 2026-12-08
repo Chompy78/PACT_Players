@@ -3,6 +3,7 @@
 > One line per change/session, **newest first**. *Why* lives in `DECISIONS.md`. Not backfilled past
 > 2026-07-21 — this repo's prior history is better read via `git log` than reconstructed here.
 
+- **2026-12-09 · Unstick sweep (Claude Code helper from home-server-setup, John's request 9 Dec)** — `TASKS.md`: the Kingdom of Halden flip moved to Done (the page went live 2026-09-22 and both reciprocal links exist). No site content changed; not pushed.
 - **2026-10-20 · Downtime: party projects** — the longer-projects paragraph now lists seven things the whole party can do together over several breaks (John, K1). No numbers on the players' page.
 - **2026-10-20 · Downtime: the Landing deed is one break only** — `Getting_Started/Downtime.md`'s longer-projects paragraph now says the Stoneharbour Landing deed has to be done in a single break between chapters (John, J1 #15).
 - **2026-10-13 · Downtime between chapters** — a new page, `Amble_Campaign/Getting_Started/Downtime.md`: one pick each chapter, made together at the start of the session; Steady or Push; earn some coin, win over a crowd, spend time with someone, look into something, put in for the Guild, work an angle, quiet help, train, or a longer project. Training is a roll for Bonus AP toward something you want to buy. Deliberately vague about gold, and no GM-only content. House Rules keeps a short summary and links to it, and Getting Started lists it. Synced from the GM repo's `D-2026-10-13-downtime-between-chapters`. Later the same day: undeclared coin noted as a pick you can give the GM privately.
