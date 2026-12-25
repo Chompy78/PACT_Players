@@ -1,5 +1,17 @@
 # PACT_Players
 
+## Ultimate goal
+
+Players can easily find what their characters have learned, up to the latest session, with nothing given away
+early.
+
+**Project level: Open.** The four action levels in John's "Autogoal risk levels" page apply as they are.
+
+Every task and plan is checked against this goal. Work that does not move it is flagged to park or drop.
+Agreed by John, 26 December 2026.
+
+## Purpose
+
 This is a [Quartz](https://quartz.jzhao.xyz/) digital-garden site. Player-facing
 content (handouts, images, lore) lives under `content/`, written as
 Obsidian-flavored Markdown (`[[wikilinks]]`, `![[embeds]]`).
