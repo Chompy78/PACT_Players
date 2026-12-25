@@ -17,7 +17,7 @@ I didn't know yet what they wanted with him. None of us did, and that same morni
 
 * * *
 
-We were not asked to go. It was made very clear that we were told. A coaster had run aground on a sandbank north of the city, and we were to go and secure its cargo. The crew would help us, the guild said. We were given a writ that explained what we were doing, ponies to ride, and the right to borrow anything we needed beyond our usual allowance. A merchants' guild was paying for the job. The job paid a bonus of six gold on top of our usual pay, and another six if the danger turned out to be worse than wild animals.
+We were not asked to go. It was made very clear that we were told. A coaster had run aground on a sandbank north of the city, and we were to go and secure its cargo. The crew would help us, the guild said. We were given a writ that explained what we were doing, ponies for the gear, and the right to borrow anything we needed beyond our usual allowance. A merchants' guild was paying for the job. The job paid a bonus of six gold on top of our usual pay, and another six if the danger turned out to be worse than wild animals.
 
 "When we get back," Archer said, "we give our oral report. Really talk it up, boys."
 
@@ -369,7 +369,7 @@ Moss took the man. He carried him up to the surface and dropped him on the deck.
 
 The man looked very startled. He looked at the crocodile for a long time. "Yes," he said. "I'm Tom."
 
-Bette helped him up the stairs, and did not let go of him.
+Bette helped him to his feet, and did not let go of him.
 
 Down in the strongroom, Caspian went in and shut the door behind him, so that as little water as possible got in. Luckily most things weren't kept on the floor. He changed back into himself and got out the sacks he'd brought. He took the scrolls first, since they were worth more dry. Then he went through the chests to find the ones that would keep water out best, and packed the books and papers into those. Moss knocked on the door, and Caspian shouted to him through it. The door flew open anyway and the water came in again. Moss came in after it, turned back into himself and shut the door, and the two of them loaded up with as much as they could carry.
 

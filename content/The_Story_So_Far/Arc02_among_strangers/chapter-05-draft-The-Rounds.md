@@ -205,7 +205,7 @@ We said maybe. We meant no. We were wrong about that too.
 
 The lane between the warehouse rows ran so narrow that the stacked crates put us in single file, and Skylar, sorting us by width, told Fenwick this one was his — he'd fit. That is the last easy thing anyone said for a while.
 
-There were two of them, waiting where the lane widened, which meant they had chosen the ground and we had walked our whole column into the neck of it. Young. Our age, or near enough that it doesn't bear thinking about, and underfed in a way we were still learning to read, with little wooden clubs. That satchel looks heavy, the first one said. We should help lighten it for you.
+There were two of them, waiting where the lane widened, which meant they had chosen the ground and we had walked our whole column into the neck of it. Young. Younger than us, by enough that it doesn't bear thinking about, and underfed in a way we were still learning to read, with little wooden clubs. That satchel looks heavy, the first one said. We should help lighten it for you.
 
 Skylar told them no. She told them no several times, each version shorter, and the last one was that they could walk away while they still had their legs — which I set down here exactly because we have never been allowed to forget she said it. They came on anyway. Sorry, the second one said, but we're just going to have to insist — formal about it, almost rehearsed, like everyone in that lane already knew how this usually ended: a scuffle, a snatched bag, boys running. They had picked the ground well. It was the rest of it they got wrong.
 

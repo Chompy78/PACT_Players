@@ -137,7 +137,7 @@ Caspian looked along the shore to the shrine, where the old torch burned even in
 
 "When did I say now?" said Caspian. On the night, after they'd signalled. That could get us two.
 
-We went over what we remembered of the landing, leaning on the river wall with the tide on the turn below us. The mud was beginning to show along the bank, grey and shining, and the smell of weed and wet rope came up off it. There had been three boats, with three or four people in each, and about two dozen runners with little carts coming down to meet them. Most were sailors and dockhands. They lived hard lives, so they'd be good at taking a knock, but they weren't fighters. Some of the runners had been as young as fourteen. We looked across at the children watching us. They were about twelve.
+We went over what we remembered of the landing, leaning on the river wall with the tide on the turn below us. The mud was beginning to show along the bank, grey and shining, and the smell of weed and wet rope came up off it. There had been three boats, with three or four people in each, and runners with little carts coming down to meet them, perhaps two dozen people all told. Most were sailors and dockhands. They lived hard lives, so they'd be good at taking a knock, but they weren't fighters. Some of the runners had been as young as fourteen. We looked across at the children watching us. They were about twelve.
 
 After five minutes or so the girl went off somewhere. The two boys stayed, sitting on a bollard a little way along and swinging their heels, and every so often one of them leaned over to say something to the other without taking his eyes off us.
 
@@ -489,9 +489,7 @@ We agreed.
 
 "So we stay out of the Low Quay," said Anders, "and you won't put this on our guild record."
 
-"Oh, you can do whatever you want. I'm only suggesting it, for your own health and safety." He went back to his reports. "And I don't know what you're talking about."
-
-"Right," said Slate, not looking up. "Excellent. Well, I'll see you later. Much later."
+"Oh, you can do whatever you want. I'm only suggesting it, for your own health and safety." He went back to his reports. "And I don't know what you're talking about." He still did not look up. "Right. Excellent. Well, I'll see you later. Much later."
 
 "Does the mess still do eggs in the morning?" Caspian asked, on the way out.
 

@@ -25,7 +25,7 @@ Fenwick pointed a spoon at him and said it was the best plan anyone had come up 
 
 From the next table we could hear the regulars telling Dela off again, the way they did every week. She charged too little. She was too good to people. How, one of them wanted to know, was she going to pay for Toby's healing? Dela said something quiet back and kept ladling. We'd stopped being surprised by how much of her generosity was held together by nothing at all.
 
-Skylar had missed the last couple of weeks of us, and wanted the whole story, so we gave it to her out of order and argued about the details. She'd been there when the cobblestones were painted red, she said, but she hadn't been there for the rest, and we told her about the girl at the door and the brother now living in our barracks in a different dorm, and the balaclavas. She heard us out. "Anyone else we've upset?" she said.
+Skylar had missed most of the last few months of us, and wanted the whole story, so we gave it to her out of order and argued about the details. She'd been there when the cobblestones were painted red, she said, but she hadn't been there for the rest, and we told her about the girl at the door and the brother now living in our barracks in a different dorm, and the balaclavas. She heard us out. "Anyone else we've upset?" she said.
 
 Nobody answered. Fenwick started counting on his fingers, ran out of fingers, and went back to his soup.
 
@@ -61,7 +61,7 @@ The next morning the job board had a single line for us: *See Slate.*
 
 It was pouring. That's what I remember, more than anything else. Rain on the courtyard and rain on the office window. That, and how uncommon it was. A message like that came maybe once a month, or once every two, and only when a job had something awkward inside it.
 
-Factor Slate had the door shut and a bowl of apples on his desk. "Would anyone like an apple?" he said. Fenwick said yes. Anders, who was closer, said yes faster, and the apple was in his bag before either of them had finished the word. Fenwick took his time choosing one, and took it hard.
+Factor Slate had the door shut and an apple on his desk. "Would anyone like an apple?" he said. Fenwick said yes, please. Anders, who was closer, said thank you, and the apple was in his bag before Fenwick had finished the word. Fenwick took it hard.
 
 ![[chapter-08b-would-anyone-like-an-apple-ignoremd.png|Would anyone like an apple|750]]
 
@@ -75,7 +75,7 @@ Lethal force was allowed on her, and on any of her people who helped her. Everyo
 
 Caspian said he had never killed anybody. He said he wasn't planning to start today. But if what she was doing was what Slate described, if she was keeping people locked up somewhere, then that changed the sum. He'd guarantee her death. Anyone else who came at us, we'd answer in kind. And anyone who wasn't fighting should be let go. Slate agreed with that, with the small, tired look of a man who had expected a longer argument.
 
-Moss signed his copy at once. He owed the Guild too much to be choosy, and everyone in the room knew it. Skylar asked what the woman had done. Slate said it wasn't for us to know. We didn't ask questions, Moss said. We signed contracts, and we completed contracts, and we painted cobblestones.
+Moss signed his copy at once. He owed the Guild too much to be choosy, and everyone in the room knew it. What had she done, Moss asked, and answered himself. It wasn't for us to know. We didn't ask questions. We signed contracts, and we completed contracts, and we painted cobblestones.
 
 Then Slate mentioned, as if it were nothing, that a team had gone into that tannery three weeks before, and hadn't come out.
 
@@ -247,7 +247,7 @@ The crowd outside had reached the door. We could hear it, an animal noise.
 
 We all knew it. Slate had said it, and the contract said it, and we'd been told to bring them out. But anyone who went through the doors in the walls was going to find the mob on the other side when they came out again. It was plain from the noise outside. If we went in to look for prisoners, we wouldn't be leaving without meeting the people outside.
 
-So we chose. Anders said he was going to set them free. Moss said he was with him. Fenwick threw Anders a light crossbow and took one for himself. Caspian said he'd go because there were people to save. Skylar told us the mob was almost on us. She said she was going to take the head and run, and Archer said he'd go with her.
+So we chose. Skylar told us the mob was almost on us. She said she was going to take the head and run, and Archer said he'd go with her. The rest of us looked at the doors in the walls. Anders said he was going to set them free. Moss said he was with him. Fenwick threw Anders a light crossbow and took one for himself. Caspian said he'd go because there were people to save.
 
 She was hurt, and she'd been hurt for hours. She'd used the last of herself keeping the fight up. She ran. She went out through the front with the thing she was carrying held close, and Archer ran with her. A few of them chased the pair of them. Most of them, as she found out later, went straight for the tannery.
 
@@ -321,7 +321,7 @@ Slate said that was understandable. The main objective had been achieved, which 
 
 He didn't tell us what she'd done. He told us she'd like to meet us.
 
-"Who's Odalys?" Moss asked.
+"Who's Odalys?" Moss asked. We had all heard the name once before, and forgotten it.
 
 "She runs the Ropewalks."
 

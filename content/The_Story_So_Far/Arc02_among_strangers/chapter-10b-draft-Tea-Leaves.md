@@ -9,7 +9,7 @@ We woke late the next morning, which turned out to be the most sensible thing an
 
 Nobody had slept more than a few hours. We had spent the night in a blind watching boats, and the evening after that arguing about them, and by the time we sat down to talk it over the morning was mostly gone. Moss came in last, smelling faintly of smoke. Nobody asked.
 
-We had two leads. One was the warehouse in the Low Quay, where the crates from the landing had gone. The other was the tavern in the Ropewalks, where Caspian had watched a wagon unload. Caspian favoured the warehouse. If a few of us made a distraction, he said, one of us could slip in at the back and look around, and he had taken up the shape of a rat for the purpose, or a mouse, something small enough that no one would look twice. Moss said he thought we were back at the wrong tree. But if that was where the party was heading, he would come.
+We had two leads. One was the warehouse in the Low Quay, where the crates from the landing had gone. The other was the tavern in the Ropewalks, where Caspian had watched a wagon unload. Caspian favoured the warehouse. If a few of us made a distraction, he said, one of us could slip in at the back and look around, and he could go in as a rat, he said, or a mouse, something small enough that no one would look twice. Moss said he thought we were back at the wrong tree. But if that was where the party was heading, he would come.
 
 Even if we opened a crate and found charms in it, the merchants would still want to know who'd brought them in, where from, and when the next lot was due.
 
@@ -61,7 +61,7 @@ Ysolt was just finishing with a woman, giving her advice about her children. She
 
 "We just came in to make a donation," Anders said.
 
-She pointed them to the donation box. Fenwick asked if there was an afternoon of work he might do for her, and Ysolt said he could sweep the shrine, and handed him a broom that was taller than he was. The courtyard would have to wait, she said. Her apprentice was training there. "She needs to concentrate," Ysolt said. "You know what teenage girls are like."
+She pointed them to the donation box. Fenwick asked if there was an afternoon of work he might do for her, and Ysolt said he could sweep the shrine, and handed him a broom that was taller than he was. Anders took hold of it as well, to help. The courtyard would have to wait, she said. Her apprentice was training there. "She needs to concentrate," Ysolt said. "You know what teenage girls are like."
 
 While this was going on, Anders walked over to the donation box and put Moss on the lid. A slot was wide enough for a spider. Moss went in.
 
@@ -163,7 +163,7 @@ When he looked up, the door had been shut and Blake was leaning against it. "Now
 
 Blake hit him again. Outside, about five minutes had gone by, and Skylar couldn't bear it any longer and sent a message. *What's going on?* Fenwick sent one back. He was being beaten, he said, quite thoroughly, and the beating was not very nice. Skylar told the rest of us we needed to send in reinforcements.
 
-The door had been shut on the warehouse itself, and nobody would let us near it. Moss said he would go as a spider again and try to sneak in, but there were people standing right in front of the line, and he could not get by them. Anders offered to make a distraction. Caspian said a cat was the smallest he could manage just then, which was not small enough to slip in anywhere, so he would go up and knock on the door. While everyone looked at the knocking, Moss went under it.
+The door had been shut on the warehouse itself, and nobody would let us near it. Moss said he would go as a spider again and try to sneak in, but there were people standing right in front of the line, and he could not get by them. Anders offered to make a distraction. Caspian found that a cat was the smallest he could manage just then, which was not small enough to slip in anywhere, so he would go up and knock on the door. While everyone looked at the knocking, Moss went under it.
 
 In the office Fenwick said he'd hit back, and did. He had nothing but his fists. It was not a great deal to hit with. He swung, and landed one, and it did almost nothing. Blake took it with a look of mild interest and hit him twice more.
 
@@ -269,9 +269,7 @@ It was not an invitation. But he led Anders to a tavern, a perfectly decent one,
 
 "Acquaintances," Anders said.
 
-"We were down at the river mouth the other night," Peter said.
-
-"It's a shame the only one we know is you." Peter turned his mug. "There was a box that went missing. You wouldn't happen to know anything about that?"
+"We were down at the river mouth the other night," Peter said. "It's a shame the only one we know is you." He turned his mug. "There was a box that went missing. You wouldn't happen to know anything about that?"
 
 Anders did not know anything about a box. He knew there had been boxes, and that Peter's men had knocked him out. He asked if Peter thought he was in a state to carry one off. Peter said probably not, but one of his friends might have been.
 
@@ -353,7 +351,7 @@ We had to decide what to do with the evening. Halder's house was the obvious thi
 
 Before that we asked ourselves what to take back to Peter. There was nothing. Moss had smoked all the cigars and drunk all the brandy. What was left was an empty box and an empty bottle, somewhere in the woods up on Shrine Hill, and they were worth six hundred gold. Anders had not tried to bargain at the time. We agreed, in a way that nobody enjoyed, that the debt was Moss's. The rest of us were on the hook with him.
 
-That night Caspian, as a cat, went into Halder's little house. In the shed behind it he found a pouch of fishing tackle that looked as if it had never been used. He searched the house. It held nothing suspicious at all. On a hook beside the front door hung a charm, an old one, much handled and worn smooth, hung there by someone who had owned it for years.
+Later, close to midnight, Caspian, as a cat, went into Halder's little house. In the shed behind it he found a pouch of fishing tackle that looked as if it had never been used. He searched the house. It held nothing suspicious at all. On a hook beside the front door hung a charm, an old one, much handled and worn smooth, hung there by someone who had owned it for years.
 
 * * *
 
@@ -367,7 +365,7 @@ Slate, we knew, would ask the one thing we could not answer, which was when the 
 
 * * *
 
-Wren found us at the guild that evening. She looked us over once, and said we looked a bit beaten up. She had heard there'd been a commotion down at the Low Quay, she said, and from the look of us she could guess who it involved.
+Before any of that, Wren had found us at the guild that evening. She looked us over once, and said we looked a bit beaten up. She had heard there'd been a commotion down at the Low Quay, she said, and from the look of us she could guess who it involved.
 
 She had been down there asking. She had a meeting that night, with contacts, she said, and would not say more. We could not think what contacts she meant. She went off before we could ask.
 
