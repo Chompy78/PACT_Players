@@ -3,6 +3,7 @@
 > One line per change/session, **newest first**. *Why* lives in `DECISIONS.md`. Not backfilled past
 > 2026-07-21 — this repo's prior history is better read via `git log` than reconstructed here.
 
+- **2026-12-25 · Slivers wording and a score (Claude Code, John's rulings; source amble-story)** — Chapters 6, 7 and 8b republished.
 - **2026-12-25 · Story consistency fixes (Claude Code, John's rulings; source amble-story)** — Chapters 5-8b, 10b, 10c and Side Tale 1 republished; one picture removed from Chapter 8.
 - **2026-12-25 · Story error fixes (Claude Code, John's request; source amble-story)** — Chapters 1-10c republished with fixes checked against the session recordings.
 - **2026-12-25 · Story revisions (Claude Code, John's request; source amble-story)** — Chapters 1-10c and Side Tale 1 republished with the 2 and 24 December revisions; reader content note added to The Story So Far.

@@ -89,7 +89,7 @@ Clause five said we had to take an inventory of the goods we recovered. Inventor
 
 We were allowed our normal gear from the stores. Anders said, pleasantly, that after the business with the borrowed goods he wouldn't be taking anything at all, and he went down to make sure everyone knew it. He wrote his name and the date in the ledger, and then he ruled a line straight through the space where the items would go, and signed under it, so that nobody could add anything afterwards. The clerk read this. The clerk's name, we learnt, was Lovis, and he did not enjoy it. "If you want something, write it down," Lovis said. "If you don't want anything, don't write anything. Don't waste my time." Anders thanked him warmly and said it was so nobody would forge his signature, and Lovis gave him a look that lasted a good deal longer than anything he'd said.
 
-The rest of us stood behind Anders with no equipment and nothing to do. Caspian asked Lovis how far off we were from better gear. Lovis said it took a promotion, and a promotion took a reputation of seven, and he turned the ledger round so we could see. Fenwick had four. Archer and Skylar had three. Anders and Moss had two.
+The rest of us stood behind Anders with no equipment and nothing to do. Caspian asked Lovis how far off we were from better gear. Lovis said it took a promotion, and a promotion took a reputation of seven, and he turned the ledger round so we could see. Fenwick had four. Archer and Skylar had three. Caspian, Anders and Moss had two.
 
 "Two more than I expected," Anders said.
 
