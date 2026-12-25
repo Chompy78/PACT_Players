@@ -149,7 +149,7 @@ Then Moss had his idea. If he turned into something big enough that swam, he sai
 
 "This might be the first plan we've actually discussed," said Skylar.
 
-So Anders went through it, counting it off on his fingers, while the spider sat between the goat's horns and the goat worked at a tuft of something growing out of the wall. Skylar, Bram and he would be at the shrine. "You two jokers," he told Moss and Caspian, would be somewhere in the water. Skylar asked whether she could swap and be down at the waterfront instead. "Please," Caspian said. "We need one sensible person at the shrine."
+So Anders went through it, counting it off on his fingers, while the spider sat between the goat's horns and the goat worked at a tuft of something growing out of the wall. Skylar, Bram and he would be at the shrine. Moss and Caspian, "you two jokers", would be somewhere in the water. Skylar asked whether she could swap and be down at the waterfront instead. "Please," Caspian said. "We need one sensible person at the shrine."
 
 When the light showed, those at the shrine would manacle whoever came out. Down at the jetty we'd only need one of the three boats. If the others came to help, Skylar said, Moss could eat them. Moss said he'd put a hole in two and tow the third.
 
@@ -265,7 +265,7 @@ Then she got down to business. Her business was really with Anders and Moss, she
 
 Then she turned to Caspian. "I believe you've heard from your little tiefling friend," she said. A contract had been authorised against guild members. It was against him.
 
-Caspian had heard Wren's warning along with the rest of us, a few days before, but nobody had told him it was him, and it showed on his face. "Pardon?" he said. "What? Sorry?"
+Caspian had heard Wren's warnings, and the first of them had named him. Even so, the shock showed on his face. "Pardon?" he said. "What? Sorry?"
 
 Odalys explained it. Anyone who wanted to do something to a guild member had to get her authorisation first, because there was an understanding with the guild. When she authorised it, she had to tell Slate. Slate had received the notice, and he had already told us that something had been authorised. It wasn't necessarily an assassination. It could be any sort of contract.
 
@@ -321,7 +321,7 @@ As we stood to go, Odalys gave Anders a pass. He, Archer and Moss had been barre
 
 * * *
 
-We went back by the northern gate. It was quite late in the evening by the time we reached the guild, and the yard was dark except for the lamp over the barracks door, with the cold coming up out of the flagstones. Moss still could not sleep.
+We went back by the northern gate. It was quite late in the evening by the time we reached the guild, and the yard was dark except for the lamp over the barracks door, with the day's heat still coming up out of the flagstones. Moss still could not sleep.
 
 Skylar had asked Slate about the pickup crew while we were eating Peter's food, and now she told us his answer. "You need to sort it out," Slate had told her. "That's why you're being paid. You've been in the town a fair while. If you need some help, I'm sure you know someone by now."
 
@@ -329,7 +329,7 @@ We did know someone. Anders said we could ask Bram and Wren. Skylar pointed out 
 
 "I'm coming," Bram said. "I'm not waiting there."
 
-There was the question of walking our prisoners home. We talked it over in the yard, stamping our feet against the cold, too tired to think well and too wound up to go in. Straight down the main road was quickest. Anders didn't fancy marching them down the main road. Skylar said that at midnight nobody would see, and what was wrong with frog-marching people down the main road in silence? Bram had been sitting on the edge of the horse trough with his elbows on his knees, and at that he stood up, pleased with all of it. "Right, cool," he said. "Can't wait for tomorrow night."
+There was the question of walking our prisoners home. We talked it over in the yard, slapping at insects, too tired to think well and too wound up to go in. Straight down the main road was quickest. Anders didn't fancy marching them down the main road. Skylar said that at midnight nobody would see, and what was wrong with frog-marching people down the main road in silence? Bram had been sitting on the edge of the horse trough with his elbows on his knees, and at that he stood up, pleased with all of it. "Right, cool," he said. "Can't wait for tomorrow night."
 
 Caspian had a better idea. We could take a wagon out of the stores, put the prisoners in the back and throw a tarp over them. A cart was fifteen gold, inside what we were allowed to draw, so he drew a cart and a mule, since Anders could not draw anything at all. We'd leave it somewhere out of the way, where nobody would see it, and bring the prisoners to it, and Caspian said we'd ask Wren to guard it.
 

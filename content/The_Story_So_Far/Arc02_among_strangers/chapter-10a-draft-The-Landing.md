@@ -145,7 +145,7 @@ There had been some trouble in the Ropewalks, but most of us stayed clear of the
 
 "It's probably us," Moss said, and pulled his boot back on as if he might need it. Anders said, "It might not be. There's a lot of guild members." Nobody sounded convinced, least of all Anders.
 
-Wren said the Ropewalks needed Praed's approval for any action against the guild, and she usually checked with the guild as well. So if it was us, we had upset someone. "We're not the first people to upset someone," she said. "We might just be the latest. We might be the only ones who've killed a child, though. People take that personally."
+Wren said the Ropewalks needed Praed's approval for any action against the guild, and Praed usually checked with the guild as well. So if it was us, we had upset someone. "You're not the first people to upset someone," she said. "You might just be the latest. You might be the only ones who've killed a child, though. People take that personally."
 
 Skylar put her face in her hands. "It's not exactly the record you want to set," she said, through her fingers.
 
@@ -179,7 +179,7 @@ Moss said if he could slip down to the water, he could swim out and listen in on
 
 Two figures were walking down to the river landing. Skylar, with Wren's sharp eyes to help, looked hard at them. One was a woman, and the other looked like a teenager. The woman walked like the keeper of the shrine, and she wore her plain shrine robes, which weren't bad for sneaking about. She was the old lady, Anders said, the one who had been questioned. Skylar looked again, and between us we worked out the girl was Nessa, Jory's sister. She wore armour, and wore it confidently, so someone was training her. The woman's name, we were reminded, was Ysolt, and she could do a little healing magic.
 
-They carried a small lamp, unlit. We watched it flash once toward the town and once out toward the water.
+They carried a small lamp, shuttered and dark. A little later we watched it flash once toward the town and once out toward the water.
 
 Moss was in the river by then, and he had attached himself to the lead boat. It was a small rowing boat for cargo, a bigger kind of rowboat, and the men in it were talking. "There's the signal," one said. "It's all good. Let's go in."
 

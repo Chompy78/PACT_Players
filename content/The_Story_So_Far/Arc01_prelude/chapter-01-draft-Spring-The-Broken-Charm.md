@@ -49,17 +49,17 @@ None of us said much about that afterwards. We were eight. We didn't have the wo
 
 * * *
 
-By then we'd half forgotten the charm anyway. Wren had seen something in the woods worth drawing more than any of it: a small animal, hurt, glowing faintly blue. It ran the moment Archer announced himself by summoning, very loudly, a tiny loaf of bread.
+By then we'd half forgotten the charm anyway. Wren wanted to draw whatever was killing the sheep, and knew a tree to watch from. What Fenwick spotted from it was a small animal, hurt, glowing faintly blue. It ran the moment Archer announced himself by summoning, very loudly, a tiny loaf of bread.
 
 We all agreed later that this was a very Archer way to meet a fairy.
 
 We watched from a tree for most of the afternoon. Wren wouldn't leave. Neither would Skylar, mostly to keep Wren company. She would never have said so.
 
-The creature crept back for the meat we'd left out. Up close it was small, and fox-shaped, and deer-shaped, and neither. It limped badly on one leg. Fenwick called it a ghost. It wasn't a ghost.
+It did not come back that afternoon. All we had was what we'd seen as it ran: small, and fox-shaped, and deer-shaped, and neither, and favouring one leg. Fenwick called it a ghost. It wasn't a ghost.
 
 The grown-ups had their own plan for it. A hunting party was already tracking it through the wood line. They were certain it was the thing killing sheep. They weren't interested in whether it was hurt first.
 
-So we told Old Marn. He was the scout who watched over us most days — kind, unhurried, about the only adult in Amble who really listened when we talked. He gave us until nightfall to prove we were right, before the hunters found it themselves.
+So we told Old Marn. He was the scout who watched over us most days — kind, unhurried, about the only adult in Amble who really listened when we talked. He gave us one day to prove we were right, before the hunters found it themselves.
 
 For the first time that day, it felt like something that mattered.
 
@@ -67,7 +67,7 @@ For the first time that day, it felt like something that mattered.
 
 We went back after dark. None of us were supposed to. We took a stolen lantern, a blanket, and more food than we needed.
 
-It came back for the meat. Wary. Limping worse than before. Then it looked up at us — all of us, together — and it spoke to us without making a sound, straight into every one of our heads at once. A leg caught in an iron trap. The pain of it. The long hours of being alone with it.
+It came for the meat we'd put out. Wary. Limping badly. Then it looked up at us — all of us, together — and it spoke to us without making a sound, straight into every one of our heads at once. A leg caught in an iron trap. The pain of it. The long hours of being alone with it.
 
 We didn't ask for that. It just arrived, the way real fear does, uninvited.
 

@@ -55,7 +55,7 @@ We had a day off owed to us, and split it as we usually did once nobody could ag
 
 The rest of us went to check on old Sabine.
 
-She'd sold off nearly everything since the flood — her nets, her tools, most of what had ever made her a net-mender rather than just a woman with an empty house. We were the nice boys who'd helped her out, she said, and she dug a few coppers out of her purse for a reward. Moss told her to keep it. Anders took it, and Moss slipped the same amount back to her. On his way out the door Anders passed Moss four gold. Once he was gone she told the others she had a plan, in the voice of someone who already knew we wouldn't like it. A woman up in the market paid good money for memories, no questions asked, and Sabine had nothing much left to lose that she valued more than staying fed. Fenwick spent half an hour trying to talk a local baker into taking her on instead, and failed kindly, the baker patient but unmoved. It wasn't much of a rescue. It was the only one on offer.
+She'd sold off nearly everything since the flood — her nets, her tools, most of what had ever made her a net-mender rather than just a woman with an empty house. We were the nice boys who'd helped her out, she said, and she dug a few coppers out of her purse for a reward. Moss told her to keep it. Anders took it, and Moss slipped the same amount back to her. She had a plan, she said, and then looked at Anders and didn't go on. Moss asked him to wait out the front. Anders went, and passed Moss four gold on his way out the door. Once he was gone she told the rest of us the plan, in the voice of someone who already knew we wouldn't like it. A woman up in the market paid good money for memories, no questions asked, and Sabine had nothing much left to lose that she valued more than staying fed. Fenwick spent half an hour trying to talk a local baker into taking her on instead, and failed kindly, the baker patient but unmoved. It wasn't much of a rescue. It was the only one on offer.
 
 "You keep your money hidden, you hear me," Fenwick told her on the way out, and meant it more than the joke he wrapped around it.
 
@@ -65,13 +65,13 @@ Moss read it over her shoulder and went quiet in that particular way of his, the
 
 "You might've brought a bit of this on yourself, you know," he said eventually, not quite looking at her, "not being as careful as you thought." It came out rougher than he meant it to — we could all hear that — and rather than take it back he just sort of softened round the edges of it instead. "I mean go careful. Not go quiet. There's a difference, and you're allowed both, alright?"
 
-Wren folded the note away small enough to vanish into a pocket and said it probably wasn't worth taking seriously anyway — whoever handed it to her hadn't looked like a keeper, hadn't looked like anyone from the shrine at all, really. We let her believe that. Mostly because none of us had anything better to give her instead.
+Wren folded the note away small enough to vanish into a pocket. Whoever handed it to her hadn't looked like a keeper, she said, hadn't looked like anyone from the shrine at all, really. Then he wouldn't take it too seriously, Moss told her. Just be wary. None of us had anything better to give her.
 
 * * *
 
 We were still curious enough, or reckless enough, to walk the Ropewalks together before the day was out, chasing the same rumour Wren had first handed Anders weeks before — crates coming ashore after dark, carried inland to somewhere nobody official wanted to look at too closely.
 
-A boy not much older than us fell into step alongside Anders almost as soon as we'd crossed into it, smiling in a way that had nothing friendly behind it. He asked what a whole crowd of guild people thought they were doing down here, since they clearly hadn't been good enough for the neighbourhood the last time. He didn't waste the insult on all of us evenly. He saved most of it for Caspian, by name, in a way that told us the story of the dead child in this district had travelled a good deal further than we'd ever wanted it to.
+A boy not much older than us fell into step alongside Anders almost as soon as we'd crossed into it, smiling in a way that had nothing friendly behind it. He asked what a whole crowd of guild people thought they were doing down here, since they clearly hadn't been good enough for the neighbourhood the last time. He didn't waste the insult on all of us evenly. He saved most of it for Caspian, by name, which told us the story of a door and a girl had travelled a good deal further than we'd ever wanted it to.
 
 We kept walking anyway, which was its own kind of mistake. A woman stopped us not much further on and told us, plainly and without much heat, to clear off before something happened that none of us would enjoy. We should have listened to her the first time. We listened properly a few minutes later, when a crossbow bolt buried itself in the ground at our feet with no warning beyond the sound of it. There was no second shot, no shouted demand, just a single, unmistakable point being made from somewhere we never found. We retreated faster than we'd arrived, back down the same street, and didn't pretend to each other that we'd learnt anything the woman hadn't already told us for free.
 
@@ -83,7 +83,7 @@ Anders had his own business to settle first. Fred had left something unpleasant 
 
 Caspian, meanwhile, had decided — without asking anyone — to spend his evenings in the guild library, teaching himself survival out of borrowed manuals, quietly and without making a thing of it. It suited him. None of us said so to his face.
 
-That night Anders lit the candle he'd carried off a sinking ship in the storm months before, and swore, straight-faced, that it was part of his religion. That fooled precisely nobody and amused everyone regardless. Caspian called it out for the lie it was, loudly enough that half the barracks laughed along with him. Somebody threatened, not entirely joking, to send a dog to sleep in whoever's bed complained next. Then somebody said that maybe we'd rather he didn't, and he put it out.
+That night Anders lit the candle he'd carried off a sinking ship in the storm months before, and swore, straight-faced, that it was part of his religion. That fooled precisely nobody and amused everyone regardless. Caspian called it out for the lie it was, loudly enough that half the barracks laughed along with him. Somebody threatened, not entirely joking, to send a dog over to sleep in Anders's bed if the candle stayed lit. Anders thought about that, said maybe not, and put it out.
 
 A few quiet days went by after that. We checked on Sabine again before the week was out, and found her hovel done up a bit, with food in it, more comfortable than we'd left it. She knew us. We were the lovely boys who'd helped her. There wasn't a net or a tool in the place, and when we asked about that she only looked puzzled.
 
@@ -95,7 +95,7 @@ So she'd gone to the woman in the market after all. She'd sold her memories, and
 
 * * *
 
-Wren didn't come back that night, which wasn't unusual enough to worry anyone straight away. By morning her bunk was still empty, and that was the part that finally felt wrong.
+A couple of nights later Wren didn't come back, which wasn't unusual enough to worry anyone straight away. By morning her bunk was still empty, and that was the part that finally felt wrong.
 
 She was in the infirmary. She'd been found unconscious outside the guild gates by a routine patrol, beaten badly enough that whoever had done it had used something more than fists. Clubs, or staffs, something that left the marks it left. The worst of the physical damage had already been closed over by whatever magic the guild kept on hand for exactly this. But she hadn't woken, and the healer on duty couldn't say for certain when she would.
 

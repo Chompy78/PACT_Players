@@ -13,7 +13,7 @@ We had two leads. One was the warehouse in the Low Quay, where the crates from t
 
 Even if we opened a crate and found charms in it, the merchants would still want to know who'd brought them in, where from, and when the next lot was due.
 
-The Ropewalks were a problem. We were known there, though not barred, and half of us were not welcome at all. Three could walk in and three could not. Moss was one of the three, for reasons everyone knew. Anders was another, and Archer a third, for reasons of their own, though Archer was laid up with a fever and wouldn't be going anywhere. Moss said he would go as a spider and ride on Anders, so that when it went wrong, as it usually did, Anders would have some backup. Caspian had offered Fenwick's hat. Moss preferred Anders.
+The Ropewalks were a problem. We were known there, and three of us had been barred since the tannery. Three could walk in and three could not. Moss was one of the three, for reasons everyone knew. Anders was another, and Archer a third, for reasons of their own, though Archer was laid up with a fever and wouldn't be going anywhere. Moss said he would go as a spider and ride on Anders, so that when it went wrong, as it usually did, Anders would have some backup. Caspian had offered Fenwick's hat. Moss preferred Anders.
 
 We settled on the tavern after dark, dressed as ordinary young people out for a drink. Until then we had the whole day, and Skylar had an idea for it. Nessa was normally at Dela's at midday. We could go and have lunch and watch her. Nobody argued, least of all Moss, who had had the night he'd had and was not about to turn down food.
 
@@ -243,11 +243,11 @@ A good many heads turned. "Who's that guy?" someone said. A few of them started 
 
 Inside, Caspian let go of the man he was fighting and made for the door, and the crowd was still thick there. Skylar had been trying to think who could help. Were there any guards in this part of town? They came through now and then, but the Low Quay was never well patrolled, and nobody cared much what happened there. There were no guard posts. There was a shrine, and nothing else.
 
-She saw Moss come out with Fenwick. So she did the only thing left: she began to walk slowly away from the door, taking the crowd with her. People drifted after her. The doorway thinned. Caspian shoved his way out of it.
+She saw Moss come out with Fenwick. So she did the only thing left: she began to walk slowly away from the door, taking the crowd with her. People drifted after her. The doorway thinned.
 
-Then a wolf came out of the warehouse, and people shouted. They scattered, naturally. Nobody tries to grab a dire wolf. Skylar kept walking, and the crowd lost interest in her. "Right," she said. "Everyone out. Get out."
+Then Caspian came out of the warehouse, still a wolf, and people shouted. They scattered, naturally. Nobody tries to grab a dire wolf. Skylar kept walking, and the crowd lost interest in her. "Right," she said. "Everyone out. Get out."
 
-We scattered to the wind. Anders was last through the door. Two men grabbed for him in the crowd, and he twisted out of their hands like an eel, using the small size that had been such a nuisance to him all his life. He slipped between them, past the wolf's empty place, and out. Moss picked Fenwick up again and ran into the shadows, still stumbling.
+We scattered to the wind. Anders was last through the door. Two men grabbed for him in the crowd, and he twisted out of their hands like an eel, using the small size that had been such a nuisance to him all his life. He slipped between them and out. Moss picked Fenwick up again and ran into the shadows, still stumbling.
 
 Nobody had died. Nobody had been taken. Nobody was hurt badly enough to die of it. It was the best result any of us could have asked for, and we got it by accident.
 
@@ -323,9 +323,9 @@ Anders looked as if he'd swallowed something sour. "Just some bad decisions catc
 
 "Because I'm the only one they know," Anders said.
 
-We looked at each other. Moss said nothing at all. It was a very deliberate not-saying. Somebody asked where everyone had been during the landing. Fenwick had been among the first to run for the wagon. Then, at last, Moss spoke. He thought it might have been Bram, he said. Bram had come with us that night.
+We looked at each other. Moss said nothing at all. It was a very deliberate not-saying. Somebody asked where everyone had been during the landing. Fenwick had been among the first to run for the wagon. Caspian said someone was about to blame Bram. Then, at last, Moss spoke. He thought it might have been Bram, he said. Bram had come with us that night.
 
-It was a very bad lie. Caspian watched Moss's face and said that Moss had told it badly. Somebody said that someone was about to blame Bram, and nobody believed it for a second.
+It was a very bad lie. Caspian watched Moss's face and said that Moss had told it badly. Nobody believed it for a second.
 
 "I had an opportunity," Moss said at last. "I took an opportunity."
 

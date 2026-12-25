@@ -11,7 +11,7 @@ It didn't start there, though. It started at Dela's, on a day off, with a plate 
 
 The regulars were all there, as always. Toby, the boy Dela had taken in, was hauling bowls between the tables. Dela was wiping down the counter. Nessa had worked out long ago which of us she wanted nothing to do with, and we had worked out which of us to send to the counter so she'd never have to carry our food. It was a system. It worked. It also meant that a bowl of soup at Dela's came with a small, steady dose of being disliked.
 
-Tam was gone. His things had gone with him, and word had come down that his contract had been bought, which is the best thing that can happen to anyone in the Guild and which still felt like a friend leaving without saying goodbye. "He kept his head down and did what he was told," Anders said. "That's Tam." We agreed that was probably exactly why. Sena hadn't turned up either. We'd known she was missing for weeks now, and had done nothing about it except keep eating the goodwill lunch, and Fenwick pointed that out with his mouth full.
+Tam was gone. His things had gone with him, and word had come down that his contract had been bought, which is the best thing that can happen to anyone in the Guild and which still felt like a friend leaving without saying goodbye. "He kept his head down and did what he was told," Anders said. "That's Tam." We agreed that was probably exactly why. Sena hadn't turned up either. We'd known she was missing for months now, and had done nothing about it except keep eating the goodwill lunch, and Fenwick pointed that out with his mouth full.
 
 Dela came over when the rush eased. She told us, kindly enough, that Nessa really didn't like us, and that she wasn't being unfair about it. She'd also heard we had a few problems in a few parts of town. Low Quay, mostly. It wasn't wise, she said, to upset everyone in the place we were going to be stuck in for a good while yet.
 
@@ -139,7 +139,7 @@ While they were watching him one of the guards turned and hammered on the door w
 
 Fenwick had promised to come running and cause a distraction if Anders put both hands in the air. Anders never did, and I'd say that was the wisest decision anyone made on that street. He told the men to keep playing, that he'd look for his friend somewhere else, and walked backwards until he was out of range, and only then turned his back and walked.
 
-Skylar met him halfway. "That did not work," she told him, in a low voice. "Out loud, you drunk idiot. Just walk the other way."
+Skylar met him halfway. "That did not work," she told him, in a low voice. Then, out loud, for the men at the door: "You drunk idiot. Just walk the other way."
 
 A couple of minutes later a man came out of the tannery. He wasn't dressed like the Ropewalks. His clothes were better, and he had the manner of someone who was used to being somewhere else. He glanced towards where we were standing, which was far enough away that he shouldn't have been able to pick us out, and then he walked away down the street in a different direction. Skylar watched him go, and fixed him in her head, the coat, the walk, how he turned at the corner.
 
@@ -247,7 +247,7 @@ The crowd outside had reached the door. We could hear it, an animal noise.
 
 We all knew it. Slate had said it, and the contract said it, and we'd been told to bring them out. But anyone who went through the doors in the walls was going to find the mob on the other side when they came out again. It was plain from the noise outside. If we went in to look for prisoners, we wouldn't be leaving without meeting the people outside.
 
-So we chose. Anders said he was going to set them free. Moss said he was with him. Fenwick threw Anders a light crossbow and took one for himself. Caspian said he'd go because there were people to save. Skylar told us the mob was almost on us. She said she was going to take the hit and run, and Archer said he'd go with her.
+So we chose. Anders said he was going to set them free. Moss said he was with him. Fenwick threw Anders a light crossbow and took one for himself. Caspian said he'd go because there were people to save. Skylar told us the mob was almost on us. She said she was going to take the head and run, and Archer said he'd go with her.
 
 She was hurt, and she'd been hurt for hours. She'd used the last of herself keeping the fight up. She ran. She went out through the front with the thing she was carrying held close, and Archer ran with her. A few of them chased the pair of them. Most of them, as she found out later, went straight for the tannery.
 
@@ -267,11 +267,11 @@ They beat us until the room went dark.
 
 Skylar reached the Guild with Archer at her shoulder. She could only hobble, and every time she thought about having left the others in that building she tried to hobble faster. Once she was sure nobody was following, she stopped and wrapped what she was carrying properly in a strip of cloak. She got a few odd looks. She walked straight through the Guild gate, and straight to Slate. Archer went in with her and stood by the door, and said nothing.
 
-He looked at her and asked where the others were. She said she thought they'd been caught by a mob. Slate asked why a mob would be after the rest of us. She reminded him about the goat and the cobblestones. She said she thought we might have done it again, and upset the Ropewalks a bit more. Or rather one of us had.
+Slate looked at her and asked where the others were. She said she thought they'd been caught by a mob. Slate asked why a mob would be after the rest of us. She reminded him about the goat and the cobblestones. She said she thought we might have done it again, and upset the Ropewalks a bit more. Or rather one of us had.
 
 "You attacked a child?" Slate asked.
 
-"No," said Skylar. There had been men guarding the tannery, she said, and they wouldn't leave, and a child had walked up while things were starting and got in the way of a goat. She'd seen the mob coming. She'd yelled a warning to the others and been hurt. She'd left because the woman kept getting back up.
+"No," said Skylar. There had been men guarding the tannery, she said, and they wouldn't leave, and a child had walked up while things were starting and got in the way of a goat. She'd seen the mob coming and yelled a warning to the others. She'd taken the head because the woman kept getting back up.
 
 She put the cloak on his desk and unwrapped it.
 

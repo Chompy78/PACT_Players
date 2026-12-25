@@ -11,7 +11,7 @@ Two winters later we found out, and the answer came with a price on it, written 
 
 * * *
 
-Two winters. That's the whole of it, and I could tell you almost nothing about the first one. What I remember is small and stupid and mine: Fenwick got a bakery apprenticeship and came home smelling of yeast for a year; Moss stopped being the tallest of us by accident and started being the tallest of us on purpose; Skylar learnt to do a thing with her hands that made the air go cold, and practised it on us, constantly, until we stopped flinching. Wren was no longer the village terror, which is not the same as calm. She still slept in the cubby some nights and at the shrine on others, and if you wanted to know anything at all about anyone in Amble, she was still the one you asked.
+Two winters. That's the whole of it, and I could tell you almost nothing about the first one. What I remember is small and stupid and mine: Fenwick was apprenticed to the family ovens and smelled of yeast for a year; Moss stopped being the tallest of us by accident and started being the tallest of us on purpose; Skylar learnt to do a thing with her hands that made the air go cold, and practised it on us, constantly, until we stopped flinching. Wren was no longer the village terror, which is not the same as calm. She still slept in the cubby some nights and at the shrine on others, and if you wanted to know anything at all about anyone in Amble, she was still the one you asked.
 
 The apprenticeships were real by then — not the pretend kind, not the ones the adults invented to keep us out from underfoot. We had masters, and a bad week's work behind us, and a few coppers each to show for it. And that winter, for the first time in our lives, we were allowed to stay in the tavern.
 
@@ -47,7 +47,7 @@ The shrine door was unlocked. It always was — it's a small village, and there 
 
 Wren pushed it open and went straight through to the little room off the main hall that Mother Yela kept as her own, still talking, and stopped. The fire had gone to embers. And Mother Yela was on the floor by the hearth, caught mid-task, one hand still reaching for something she'd never got to.
 
-There was a fine grey dust over her skin. It had settled into the creases of her hands and across her clothes, pale and even, like flour, and Fenwick said so out loud — *it's flour, she's been baking* — because Fenwick had worked in a bakery for a year and it was the answer that let the morning stay ordinary for four more seconds.
+There was a fine grey dust over her skin. It had settled into the creases of her hands and across her clothes, pale and even, like flour, and Fenwick said so out loud — *it's flour, she's been baking* — because Fenwick had grown up in a bakery and it was the answer that let the morning stay ordinary for four more seconds.
 
 It wasn't in the room — not on the table, not on the floor, not anywhere else in that house. It was only on her.
 
@@ -61,7 +61,7 @@ We carried her to her bed. All of us except Skylar, who said — correctly, and 
 
 I want to be careful here, because of what came after, and because it would be easy to make us sound more frightened than we were. We weren't frightened, we were *organised* — we knew exactly what you did when an adult went down, because we'd done it a dozen times: you fetched the healer, the healer fixed it, and then the adults took over and told you to go away. Old Corr had put us back together after most of the stupid things we had ever done to ourselves.
 
-It did not once occur to any of us that the healer might already be lying on his own floor.
+It did not once occur to any of us that the healer might already be lying under the same dust.
 
 * * *
 
@@ -201,7 +201,7 @@ The count got higher every morning. Old Rowan caught it, and Moss went and sat w
 
 Within a few days he had stopped answering anybody. Moss's elder sister had it, and she was eighteen. Fenwick's brother and sister both had it. Then one morning there was a faint tinge of grey on Fenwick's own skin, and we remembered that what Nell had said about children was unaffected *or slower*.
 
-None of us could prove a thing. All of us were certain. There is a particular kind of anger that comes from being sixteen and right and completely unable to do anything about it, and with the count of the sick going up and Nell working herself into the ground and the roads frozen shut, that anger had turned into a plan.
+None of us could prove that Marek and Thale had a pearl. All of us were certain. There is a particular kind of anger that comes from being sixteen and right and completely unable to do anything about it, and with the count of the sick going up and Nell working herself into the ground and the roads frozen shut, that anger had turned into a plan.
 
 * * *
 
@@ -259,7 +259,7 @@ Anders got to Moss and got the pearl out of his hand and went through Nell's hou
 
 *Watch those bolts!* Thale shouted at him. Anders kept going, downhill, towards the middle of the village where the well is.
 
-Old Piper's stupid story. That is what was in Anders' head. A blind drunk's tall tale about a well, told for a free drink, that not one of us had believed.
+Old Piper's stupid story. That is what was in Anders's head. A blind drunk's tall tale about a well, told for a free drink, that not one of us had believed.
 
 *You idiot!* Thale screamed at him. *No!*
 
@@ -285,7 +285,7 @@ By morning most of the village was going to live.
 
 * * *
 
-They would come for us that evening, and we knew it, and we spent that evening — the last free hours of our lives — sitting up in the cubby arguing about it. Anders wanted to run. Leave Amble, that night, all of us. He was talked out of it by the observation that six teenagers with no supplies would last about a day and a half in that weather. Then he suggested poisoning Thale with plague dust, assuming anyone could actually get their hands on any, and after that he suggested charging the guild twenty thousand gold for the privilege of drinking out of our well, and it was Moss, in the end, who said we should just explain ourselves. Which was, he pointed out, easier.
+They would come for us, and we knew it, and we spent that evening — the last free hours of our lives — sitting up in the cubby arguing about it. Anders wanted to run. Leave Amble, that night, all of us. He was talked out of it by the observation that six teenagers with no supplies would last about a day and a half in that weather. Then he suggested poisoning Thale with plague dust, assuming anyone could actually get their hands on any, and after that he suggested charging the guild twenty thousand gold for the privilege of drinking out of our well, and it was Moss, in the end, who said we should just explain ourselves. Which was, he pointed out, easier.
 
 Fenwick told us about the wink, and that Marek had pulled his punches. None of us knew what to do with that. But we already knew what was coming. Anders said it out loud: *the guild's going to want recompense for what we did.* And then: *how are we going to pay them back?* And then, into the dark, the thing that decided the next seven years of all our lives — *we could offer to work for them.*
 
@@ -323,7 +323,7 @@ I want to be honest about the arithmetic, because we have all done it since, sep
 
 Marek was sitting at a table with the contracts. Fenwick said he'd always been told not to sign anything he couldn't understand fully, and asked whether we could simply decline. "I don't think you really get a choice," Marek said, and Fenwick said that made it an illusion, and Marek agreed that it did, and added that if we didn't sign it then somebody else would be signing it on our behalf. Our parents already had. They'd had no choice either.
 
-Marek asked who was going first. Moss nominated Caspian, as the ringleader, and then Archer, and then Skylar, and while he was still going Anders said he'd go first. "Show us your shoulder," Marek said. He had a stamp, and the stamp was hot, and an iron coin burned itself into the skin of every one of us in turn. Anders yelled and then signed, and a small magical light passed over the contract as he did it, sealing whatever it was we had just agreed to. Moss was next, and he screamed.
+Marek asked who was going first. Moss nominated Caspian, as the ringleader, and then Archer. Fenwick put up Skylar, as the dark figure who had been controlling it the whole time. While they were still going Anders said he'd go first. "Show us your shoulder," Marek said. He had a stamp, and the stamp was hot, and an iron coin burned itself into the skin of every one of us in turn. Anders yelled and then signed, and a small magical light passed over the contract as he did it, sealing whatever it was we had just agreed to. Moss was next, and he screamed.
 
 Fenwick, sixteen and about to be branded, asked Marek whether the brand came in a smaller size. "It's good that you can keep your sense of humour," Marek told him. "You'll need it where you're going."
 
@@ -353,7 +353,7 @@ He put them down in front of us.
 
 Moss told him to put it on the guild's tab, and Anders — who had been doing sums in his head since the moment Thale said the number — worked out that we now owed seven hundred and fifty gold each and three gold pieces between us.
 
-Later, Marek took us aside — Thale had disappeared off somewhere, which I suspect was deliberate on both their parts — and gave each of us a second iron coin, unbranded, to carry. One for showing, he said, and one on your shoulder for when you'd rather not. There's a cost to replace them. Don't incur it.
+Later, Marek took us aside — Thale had disappeared off somewhere, which I suspect was deliberate on both their parts — and gave each of us a second iron coin, unbranded, to carry. One on your shoulder, he said, and one to show when you'd rather not show that. There's a cost to replace them. Don't incur it.
 
 And then he said the thing that has never once let me alone. He said not to worry too much about the other town. They hadn't really needed it, he said. It was insurance the guild had sold them in case Grey Fever ever came their way, and it likely never would have.
 
@@ -365,7 +365,7 @@ Ten thousand people, from Thale, to make six children sign. Nobody at all, from 
 
 We left in the morning. It was still snowing. The guild caravan had come through in the night — two wagons and a handful of riders in grey coats, with Corvin Thale already mounted at the head of it, waiting.
 
-The people we'd saved were too weak to come and see us go — that was the thing nobody had thought about. Most of them wouldn't be properly on their feet for weeks. So the crowd that gathered to watch six teenagers walk out of Amble under guild escort was thin, and half of it was children: the ones who had lived, out at the front, watching us go as though we were an adventure leaving town. Behind them stood the few adults who could manage the standing, and they were mostly the families of the people we hadn't got to in time, and they cried. Our own families weren't there at all, because our own families were the ones lying at home recovering.
+The people we'd saved were too weak to come and see us go — that was the thing nobody had thought about. Most of them wouldn't be properly on their feet for weeks. So the crowd that gathered to watch seven teenagers walk out of Amble under guild escort was thin, and half of it was children: the ones who had lived, out at the front, watching us go as though we were an adventure leaving town. Behind them stood the few adults who could manage the standing, and they were mostly the families of the people we hadn't got to in time, and they cried. Our own families weren't there at all, because our own families were the ones lying at home recovering.
 
 Fenwick looked at the size of the crowd and said there weren't many people here, for how many we saved. Then he said he didn't know how he felt about that, and nobody offered to help him work it out, because none of us could have.
 

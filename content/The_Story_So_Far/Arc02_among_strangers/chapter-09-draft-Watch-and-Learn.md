@@ -133,7 +133,7 @@ We finished the count in the storeroom, all of us except Moss. The shelves ran t
 
 It reminded us of the woman in the tannery, the one who had kept making us old. Skylar had put her down for good, and had carried the head back to the guild. Skylar said the bottle had the same feeling about it. Bad energy, she said. We all agreed, because we did.
 
-Anders decided to ask Dela directly. He shut his eyes, reached into his own head, and spoke to her without a sound. It was strange to hear her voice in there, saying things nobody else could hear. Did she want them to log the bottle? Or could they just write it down as a random bottle, like all the others?
+Anders decided to ask Dela directly. He shut his eyes, reached into his own head, and spoke to her without a sound. It was strange to hear her voice in there, saying things nobody else could hear. Did she want us to log the bottle? Or could we just write it down as a random bottle, like all the others?
 
 "It's a bottle," Dela said, inside his head. "It was given to me by my grandfather. He said never to open it until the time came when I'd know that I needed to."
 
@@ -201,7 +201,7 @@ The man turned back to Caspian. "This is your last chance to walk, friend," he s
 
 Anders came back with the knife, dusty from the gutter, and held it out again. It was worth more than it looked, he said. The man said he had been to the market and could buy his own knives there, thank you, and threw it again. He did not want any of Anders' pretend knives, he said, and Anders had a fairly outrageous story and no chance of convincing anyone with it.
 
-"How many of us are there?" the man asked.
+"How many of you are there?" the man asked.
 
 "Four," said Moss, who then said he spoke Common, Goliath and Gnomish. Nobody asked him to prove it.
 
@@ -231,7 +231,7 @@ Anders said he was afraid so.
 
 * * *
 
-We were back at the guild before long. The quartermaster took the inventory, then sent us along to the records clerk, Ilsabet Marrow. She took the ledger, turned it over, checked the front and back, and thanked us. We asked whether we were to take anything back to the agent. Nothing, she said, unless we had asked for the list of debts for the recovery. We had not.
+We were back at the guild before long. The quartermaster looked over the inventory, then sent us along with it to the records clerk, Ilsabet Marrow. She took it, turned it over, checked the front and back, and thanked us. We asked whether we were to take anything back to the agent. Nothing, she said, unless we had asked for the list of debts for the recovery. We had not.
 
 We had lunch at the guild, at the long table by the wall, where nobody could see us going back to Dela's. Wren came over while most of us were eating. She asked whether we didn't normally eat at Dela's at lunchtime.
 

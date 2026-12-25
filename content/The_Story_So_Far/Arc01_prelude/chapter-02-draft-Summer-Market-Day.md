@@ -81,7 +81,7 @@ We gave him a hard time about it anyway, because that's what you did at twelve. 
 
 Fenwick picked up something stranger while he minded the family stall — a rumour that someone had bought every barrel of lime in the village, in advance, without haggling. We found the barrels ourselves later, eight of them, sitting unwatched on a cart nobody had thought worth guarding. We took a handful each. Moss for his father's fields. Anders for the shop, allegedly for tea, which none of us believed. It felt like nothing. Looking back, it probably wasn't.
 
-Then someone stole the baker's ledger, and Amble stopped being boring for the second time that day.
+Then someone stole the ledger off Fenwick's own family's stall, while Fenwick was minding it, and Amble stopped being boring for the second time that day.
 
 We chased him through half the market — over Moss's potato stall, past Marek, who watched and did nothing, past a dozen adults who assumed it was a game. He wasn't playing. He threw something into a string of pack animals and they went from calm to charging in a breath, and there was a child standing right in the middle of where they were going.
 
@@ -123,11 +123,11 @@ By evening we had a plan for the night that had nothing to do with any of that. 
 
 We were not supposed to be awake. We were definitely not supposed to be at the old cart shed, the one the Tanner's dog wouldn't go near, the one with a ghost story attached to it that none of us actually believed and all of us wanted to.
 
-Anders brought stolen smokeleaf. Skylar brought a lantern and a length of rope. Someone brought bread, because someone always brought bread. We climbed down from the cubby with a plan that amounted to *walk there and see*, which was, by then, the only kind of plan we ever really made.
+Anders brought stolen smokeleaf. Skylar brought a lantern and a length of rope. Someone brought bread, because someone always brought bread. Wren brought herself, and opinions. We climbed down from the cubby with a plan that amounted to *walk there and see*, which was, by then, the only kind of plan we ever really made.
 
 Being quiet was never going to happen. Not with a Goliath among us, and a halfling who still smelled faintly of grease from that afternoon.
 
-Something bit Anders' ankle before we'd even reached the door. Then it bit Skylar. Then we were standing in the dark counting rats — four, then more than four, then too many to count — and none of us were landing a hit on anything. Fenwick got one with a rolling pin, which felt, at the time, like the only victory available to us.
+Something bit Anders's ankle before we'd even reached the door. Then it bit Skylar. Then we were standing in the dark counting rats — four, then more than four, then too many to count — and none of us were landing a hit on anything. Fenwick got one with a rolling pin, which felt, at the time, like the only victory available to us.
 
 The rats were coming out of the shed, so Skylar threw the lantern at the shed.
 
@@ -151,6 +151,6 @@ Fenwick hadn't come back with us that night either. In all the scrambling, nobod
 
 We didn't know it yet, but that was the last secret we ever kept that didn't matter.
 
-Amble buried the old cart shed's ashes the way it buried most things that summer — quietly, and quickly, and without asking too many questions it didn't want the answers to. Moss started learning the woods properly that season. Skylar went looking for someone who could teach her more than a cantrip. Fenwick kept training with Bram, since Marek forgot his name every single time he passed through — and Fenwick never once let that stop him asking again.
+Amble buried the old cart shed's ashes the way it buried most things that summer — quietly, and quickly, and without asking too many questions it didn't want the answers to. Moss started learning the woods properly that season. Skylar went looking for someone who could teach her more than a cantrip. Fenwick took to sparring with Bram, and went on asking Marek, who went on forgetting him.
 
 We were still twelve. We wouldn't be for very much longer.

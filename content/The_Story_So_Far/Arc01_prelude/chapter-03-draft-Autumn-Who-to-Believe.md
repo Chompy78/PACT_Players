@@ -7,7 +7,7 @@ draft: false
 
 We were still twelve. We wouldn't be for very much longer.
 
-That was how we left it last time, half a joke and half a warning, and two years took the joke out of it — real apprenticeships this time, not the pretend kind. Competent, barely, and not yet named as anyone's apprentice, which felt less like an achievement and more like being handed a chore nobody had explained properly. Wren ran the cubby house like she owned it, because as far as any of us could tell, she did, with Mother Yela's harsh-but-mostly-absent blessing. Fenwick and Archer weren't with us that autumn — apprenticeships pull in different directions, and there were whole weeks by then when the group was whoever happened to be free. None of us thought of it as anyone leaving. It only looks that way from here.
+That was how we left it last time, half a joke and half a warning, and two years took the joke out of it. We were learning trades in earnest by then: competent, barely, and not yet named as anyone's apprentice, which felt less like an achievement and more like being handed a chore nobody had explained properly. Wren ran the cubby house like she owned it, because as far as any of us could tell, she did, with Mother Yela's harsh-but-mostly-absent blessing. Fenwick and Archer weren't with us that autumn — apprenticeships pull in different directions, and there were whole weeks by then when the group was whoever happened to be free. None of us thought of it as anyone leaving. It only looks that way from here.
 
 Bram — never one of us, exactly, but never quite not, either — grew into the size his father had always seemed to be daring him toward, and got quieter as he grew. Being loud had stopped working for him somewhere along the line. And sometimes, if you were out past the tree line at the right hour, you'd catch the fey creature we'd saved back when we were eight — bigger now, bolder, in no particular hurry to bolt at the sight of us. It had stopped being afraid of us before we'd stopped being afraid of most things. None of us thought much about what that meant.
 
@@ -15,13 +15,13 @@ None of that is why this part matters, though.
 
 It's the morning Wren didn't turn up for breakfast.
 
-It wasn't unheard of. Wren had never been much for schedules, and Mother Yela's grip on her had always been more theory than practice. Caspian and Moss headed for the woods, same as always, whenever they wanted an excuse to be outdoors, and Anders went with them, trailing at a respectful, entirely unnecessary distance the whole way — convinced he was being subtle about it. He was not being subtle about it. He'd been not being subtle about it for years, and by now the whole village had simply stopped mentioning it. You stop noticing a smell you've lived with long enough. Skylar went the other way, alone, because somebody had to actually look properly instead of just wandering off with an excuse.
+It wasn't unheard of. Wren had never been much for schedules, and Mother Yela's grip on her had always been more theory than practice. Caspian and Moss headed for the woods, same as always, whenever they wanted an excuse to be outdoors, and Anders went with them, trailing at a respectful, entirely unnecessary distance the whole way — convinced he was being subtle about it. He was not being subtle about it. He'd been not being subtle about it for years, and by now the whole village had simply stopped mentioning it. You stop noticing a smell you've lived with long enough. Skylar stayed behind, alone, because somebody had to actually look properly instead of just wandering off with an excuse.
 
-She didn't have to go far. She started with the cubby itself, and there, before she'd even properly begun, she found the two things that should never have been left behind: Wren's little sketchbook, and her charcoal. Wren didn't go anywhere without them. She'd rather have forgotten her own boots. Skylar went through the sketchbook, left it in the cubby, and went into town on her own.
+She didn't have to look far. She started with the cubby itself, and there, before she'd even properly begun, she found the two things that should never have been left behind: Wren's little sketchbook, and her charcoal. Wren didn't go anywhere without them. She'd rather have forgotten her own boots. Skylar went through the sketchbook, left it in the cubby, and went into town on her own.
 
 * * *
 
-The sketchbook was where the real trail started. Half of it was ordinary — hay, a dog, a chicken drawn with more affection than accuracy — but three pages back there was a cart, drawn and redrawn, the wheels done over and over like she couldn't get them right, or couldn't stop trying. Further on, a sketch of Councilman Pike's house, bigger and finer than its neighbours, the kind of house a girl with a grudge against its owner might draw without quite admitting to herself why.
+The sketchbook was where the real trail started. Half of it was ordinary — hay, a dog, a chicken drawn with more affection than accuracy — but three pages back there was a cart, drawn and redrawn, the wheels done over and over like she couldn't get them right, or couldn't stop trying. Further on, a sketch of Councilman Pike's house, bigger and finer than its neighbours, the kind of house a girl with a grudge against its owner might draw without quite admitting to herself why. And near the back, drawn with real care, a burial token.
 
 Nobody in town had seen Wren. That happened often enough — she disappeared for stretches at a time and always came back unannounced. What caught at us was how thoroughly nobody had seen her, in a village where everybody knew everyone else's business inside the hour.
 
@@ -29,7 +29,7 @@ Mother Yela sent Skylar up to the bell loft in the end — the little nook above
 
 ![[chapter-03-wren-bell-loft-discovery-ignoremd.jpeg|Wren's hidden nest in the bell loft|750]]
 
-She also found a burial token. Old Martha's, specifically — buried with her not three months past, everyone agreed, no possible way it should have been anywhere but underground with her. Skylar left it where it was. She didn't want to go digging through Wren's things. It took her the better part of two hours to track the boys back down in the woods and drag the whole strange morning back into one conversation. Caspian and Moss had found nothing that looked remotely like a missing girl — plenty of rabbit signs, plenty of sheep droppings — and Anders had found nothing at all beyond an excuse to smoke his pipe where nobody could tell him not to.
+She also found a burial token, the same one Wren had drawn. Burial tokens go into the ground with the person they are carved for. Skylar left it where it was. She didn't want to go digging through Wren's things. It took her the better part of two hours to track the boys back down in the woods and drag the whole strange morning back into one conversation. Caspian and Moss had found nothing that looked remotely like a missing girl — plenty of rabbit signs, plenty of sheep droppings — and Anders had found nothing at all beyond an excuse to smoke his pipe where nobody could tell him not to.
 
 * * *
 
@@ -51,9 +51,9 @@ We have never once been able to decide whether she was already inside that shed.
 
 The others found rather more. The tannery was working that afternoon, smoke up, Halloway in it — and Halloway caught Anders halfway into the back of his wagon and wanted to know what the pair of them thought they were doing. Anders said he was enquiring about an apprenticeship. Nobody believed that, least of all Halloway. But the wagon was empty, and there was nothing to hold them there, and they went.
 
-They went to the graveyard next, because they'd shown Mother Yela Wren's drawing of the burial token and she had known it at once for Old Martha's. Old Martha's plot was undisturbed. No fresh digging, nothing dragged up out of the earth. The flowers on it were wrong, though — not the ones she'd been buried with, not the ones anyone remembered her favouring. They were old flowers, dried out under a little stone. They just weren't hers.
+They went to the graveyard next, because they'd shown Mother Yela Wren's drawing of the burial token and she had known it at once for Old Martha's, buried with her not three months past. Old Martha's plot was undisturbed. No fresh digging, nothing dragged up out of the earth. The flowers on it were wrong, though — not the ones she'd been buried with, not the ones anyone remembered her favouring. They were old flowers, dried out under a little stone. They just weren't hers.
 
-Somebody besides us had been visiting a dead woman's grave, and none of us liked that thought as much as we pretended to.
+Somebody besides us had been visiting a dead woman's grave, and none of us liked that thought, however little we let it show.
 
 So Skylar went back up to the bell loft and fetched the token down.
 
@@ -67,7 +67,7 @@ That left Bram, who was standing next to them. Wren had written down that he was
 
 The stranger found them on the road back into town. Hide armour, two dogs built more like wolves than anything you'd want licking your hand, no interest whatsoever in being friendly. He wanted the tannery. Skylar gave him directions he hadn't asked politely for, and he paid her for them: one copper piece, and a folded note that said, in its entirety, that she was an arsehole. Nobody ever worked out whether he had a specific grievance or simply enjoyed insulting children for coin. They suspected it was recreational.
 
-They followed him at a careful distance and watched him vanish into the tannery. Shouting came out of it, none of it clear enough to make out. Then the stranger and Halloway came out together, dogs at heel, and struck off into the woods behind the works — toward, Skylar half-remembered from town gossip, an old shed left over from when the tanning had still been done out there.
+They followed him at a careful distance and watched him vanish into the tannery. Shouting came out of it, none of it clear enough to make out. Then the stranger and Halloway came out together, dogs at heel, and struck off into the woods behind the works — toward the old shed left over from when the tanning had still been done out there.
 
 * * *
 
@@ -119,7 +119,7 @@ Moss got there first. He had been marching up to back Bram, and then he was simp
 
 Anders had slipped around the back to reach Wren while the stranger and the one remaining dog were busy with Moss and Bram. Caspian put the dog down — good, clean, over fast — and told Halloway, who had come out of the shed with a torch, to drop it or get the same.
 
-Halloway panicked. He threw something at Caspian that burned where it landed, and then he set to burning the pages he'd torn out of her book and kept as insurance against exactly this — Wren's evidence, going up in smoke in front of us. Bram took one more swing at him, and that was enough. "I surrender!" Halloway said. Caspian got to the book and stamped it out underfoot, singed but legible, seconds before it would have been ash.
+Halloway panicked. He threw something at Caspian that burned where it landed, and then he set to burning the book he'd taken from her and kept as insurance against exactly this — Wren's evidence, going up in smoke in front of us. Bram took one more swing at him, and that was enough. "I surrender!" Halloway said. Caspian got to the book and stamped it out underfoot, singed but legible, seconds before it would have been ash.
 
 Skylar went down. Anders went down. Caspian went down too, briefly, gulping air in the mud with no memory of the hit that put him there. That left Moss and Bram. Everyone else of ours who had come to fight was on the ground.
 
@@ -145,7 +145,7 @@ So Moss went and looked. There were sacks, and oilcloth, the sort of thing you'd
 
 * * *
 
-We bound Halloway, loaded our wounded into his own cart, and rode back into Amble with Anders running ahead the whole way to fetch Councilman Pike. What we told the council, once we'd caught our breath, came out a good deal more dramatic than it needed to be — there may have been embellishments. There were definitely embellishments. Nobody stopped us.
+We bound Halloway, loaded our wounded into his own cart, and rode back into Amble. Anders, awake again by then, ran ahead from the first houses to fetch Councilman Pike. What we told the council, once we'd caught our breath, came out a good deal more dramatic than it needed to be — there may have been embellishments. There were definitely embellishments. Nobody stopped us.
 
 Old Corr healed us as he always had, moving from one to the next with the same unhurried patience he'd used on scraped knees a decade ago, as if a slashed face and a near-fatal beating were just a bigger version of the same old mischief. It should have felt insulting. Mostly it felt like being tucked in. We were fourteen, we'd nearly died in a lime pit at dusk, and somehow it still felt like being handed a bandage and sent back out to play.
 
