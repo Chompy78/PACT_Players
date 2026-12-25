@@ -21,7 +21,9 @@ Caspian had taken the guild's steady work and then pushed for something extra. I
 
 Skylar was grumpy as hell in the mornings, and she had stopped pretending otherwise. "I'm just not a morning person," she said. "Leave me alone." After a coffee she was a different girl, so Moss suggested we carry a coffee around with us.
 
-That morning the guild had us in the warehouses doing a stocktake, which was as exciting as it sounds. The news came from whoever happened to be standing nearest. Sena was back, the guild member who had gone missing. She'd had a year left when she vanished, and her debt had almost been paid. But the charges had kept landing on her account the whole time she was away, and the time away didn't count as time served. Now she had ten months left, and she was particularly grumpy about the money. Tam wrote from his new post to say he was enjoying the work. He had been made grade two, and he said it was much better out of Stoneharbour, in a small country town. It was a bit dangerous, he said, but a lot more exciting than endless streets.
+We were counting stock in the warehouses when word reached us that Sena was back. When she'd refused to cross the picket line she'd had a year left to serve and her debt had been nearly paid. The guild had kept charging her the whole time she was gone. None of those days counted towards her time. She still had ten months to serve, and it was the money she was sore about.
+
+Tam wrote from his new post to say he was enjoying the work. He had been made grade two, and he said it was much better out of Stoneharbour, in a small country town. It was a bit dangerous, he said, but a lot more exciting than endless streets.
 
 Then word went round that a new group of indentured was coming in that day. We were to meet them, feed them lunch and show them around, which the guild called an honour, since we were still grade one.
 
@@ -199,7 +201,7 @@ Skylar said our task was to bring the intelligence back, not people. "Wait, Skyl
 
 Wren said that when we found the right person and interrogated them somewhere secure, we might leave the boys there. "Do you trust the boys?" Skylar asked. Anders asked why we'd brought them at all, then said that was a good point, and he'd known it as soon as he said it. Bram, who was one of the boys, said nothing, but it was a loud nothing.
 
-We still hadn't found out enough. Skylar said we had identified people who were involved, and she had done some pretty sketches. Anders said we were meant to find out what they were smuggling and what they planned, and leaving now wouldn't be doing the job properly. Skylar said taking the ringleader would be very obvious. It was better to grab one of the cart people. Anders said let's take Nessa, since she'd been through it once already. Skylar said no, an underling who was with the ringleader would be noticed, and we knew where to find Nessa anyway. We didn't have to take her tonight.
+Skylar had faces in her sketchbook. Anders still wanted to know what was in the crates. Skylar favoured one of the cart people. Taking the ringleader would be too obvious. When Anders suggested Nessa, Skylar pointed out that we knew where to find her. We didn't have to take her tonight.
 
 "Why don't we just wait and see what happens?" Anders said.
 
@@ -373,9 +375,9 @@ Caspian rubbed his eyes. "Sorry, I'm a bit lost, like Moss," he said. "Our order
 
 Bram said we should just go in and bang some heads around at the tavern. "You're an idiot, Bram," Wren said, and the two of them were at each other across the loaf before anyone could stop them. Skylar moved the lamp.
 
-Anders said he wasn't going near the Ropewalks. They hated him there, and they knew it had been him at the wagon. He had upset people down there before, and they remembered his face. "I'll go with Nessa," he said, "but I need people."
+Anders said he wasn't going near the Ropewalks. They already hated him there and they'd seen his face at the wagon. "I'll go with Nessa," he said, "but I need people."
 
-Moss had been turning an apple core over in his fingers. He reminded us what Slate had said. Slate had never wanted the guild involved. He only wanted whoever was bringing the goods in found without being tipped off, so he could catch them and carry out the warrant. That was why he wanted someone taken somewhere secure. "I'm just clarifying," Moss said, "before we inevitably don't follow through."
+Moss had been turning an apple core over in his fingers. Slate wanted a prisoner who couldn't tell the smugglers the guild was after them, he reminded us. "I'm just clarifying," Moss said, "before we inevitably don't follow through."
 
 Then he asked what we meant to do with Nessa once we'd finished with her, because the moment we let her go she would warn the others.
 
@@ -383,7 +385,7 @@ Then he asked what we meant to do with Nessa once we'd finished with her, becaus
 
 Nobody argued with the description. The lamp hissed. Skylar asked whether Nessa was still living with Dela, and she was, in the same cook shop where we ate nearly every day, and one of us worked out that the moment she went missing Dela would be the first to ask us to help find her.
 
-Anders said Wren might get hold of a sleeping charm, and we could put it in Nessa's drink. "I'm not touching Nessa," Moss said. Caspian said he'd identified other members of Jory's old gang hanging around the warehouse, and it might be easier to grab one of them. They would put up more of a fight, Moss pointed out. Anders said Wren's sleeping charm could go in the man's food at Dela's, and we could follow him home. That was where the conversation stood when Caspian changed the subject.
+Anders said Wren might get hold of a sleeping charm, and we could put it in Nessa's drink. "I'm not touching Nessa," Moss said. Caspian said he'd identified other members of Jory's old gang hanging around the warehouse, and it might be easier to grab one of them. Moss reckoned the men at the warehouse would put up more of a fight. Anders was still working out how to get the charm into a man's food at Dela's when Caspian changed the subject.
 
 We did not settle it that night.
 

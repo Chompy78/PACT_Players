@@ -19,7 +19,7 @@ Fenwick and Archer tried to pull Bram off her. Caspian went for his legs. Moss w
 
 Nobody won.
 
-Wren slipped free somewhere in the middle of it and ran. She had the charm. None of us noticed that until much later. Bram stormed off with his own two friends, the ones who weren't us and never would be, still swearing revenge on people twice his size. The rest of us limped home with grass stains and a story we needed to get straight before our parents heard a worse one.
+Wren slipped free somewhere in the middle of it and ran. She'd taken the charm. None of us knew that until we caught up with her. Bram stormed off with his own two friends, the ones who weren't us and never would be, still swearing revenge on people twice his size. The rest of us limped home with grass stains and a story we needed to get straight before our parents heard a worse one.
 
 * * *
 

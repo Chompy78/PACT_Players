@@ -65,7 +65,7 @@ Archer asked whether he knew any good fishing spots.
 
 He said he'd take Archer out on one of their days off, when they were back. Then he took out a length of line and showed Archer how to tie a Stoneharbour knot, and told him which pub in the Low Quay was his favourite. Archer learnt the knot. He still ties it.
 
-The last watch was Moss and Ordis. Moss said nothing for a while. Then he said, "You know the deaths of the children weren't intentional, right?"
+The last watch was Moss and Ordis. Moss said nothing for a while. Then he said, "You know the deaths of the children weren't intentional, right?" There had been one death. The second boy had lived, but Moss always counted them both.
 
 "I know someone as gentle and soft as you is not that sort of person," Ordis said. "Well. I hope not."
 
@@ -103,7 +103,7 @@ Moss said they could. They made a great fuss of Brambleback, and of the blue and
 
 "Murders small children, mostly," Moss said.
 
-The girl laughed at him. That was like getting coal in your stocking, she said, or being told the bogeyman would get you if you went out at night. We let her think he was joking.
+The girl laughed at him. That was like getting coal in your stocking, she said, or being told the bogeyman would get you if you went out at night. We let her think he was joking. He was exaggerating, which was not the same thing.
 
 She wanted to know whether we were from Stoneharbour. We had all borrowed plain gear for the trip, with no guild markings on any of it, and Moss said, "Maybe." Archer said we were just passing through. Caspian, who thought we had stopped to get information, asked whether either of them had heard any stories about a shipwreck.
 
@@ -149,7 +149,7 @@ Ordis came back after about ten minutes and changed back into herself. For a mom
 
 The water out there was shallow enough to wade at low tide. It was high tide now, just on the turn, and the tides on that coast run two or three metres. Low water was six hours off. We found the driest spot Ordis could point us to and waited three or four hours for the tide to drop far enough. Jory suggested we make a proper camp there with a fire going, in case anyone came back hurt.
 
-Then there was the question of who stayed behind. Wren said straight away that she was happy to stay. It was very clear she had no wish at all to get wet. Ordis said she could stay too. She could change shape and be a lot of help out there, she said, but there were already two of us who could do that. Caspian wanted her healing with us. Ordis was happy either way, but somebody really ought to stay with Wren, she said. Moss agreed. Wren was not the most capable when it came to defending herself.
+Then there was the question of who stayed behind. Archer offered, if he was needed. Wren said straight away that she was happy to stay. It was very clear she had no wish at all to get wet. Ordis said she could stay too. She could change shape and be a lot of help out there, she said, but there were already two of us who could do that. Caspian wanted her healing with us. Ordis was happy either way, but somebody really ought to stay with Wren, she said. Moss agreed. Wren was not the most capable when it came to defending herself.
 
 "I reckon Wren's probably more dangerous than all of us," Caspian said.
 
@@ -409,7 +409,7 @@ Mabbot thanked us, which we hadn't expected, and offered to help us get the good
 
 * * *
 
-It was a full day's walk back to Stoneharbour, along the same dunes, with the wet still in our boots and our packs heavier than they had been coming out. On the way Caspian started thinking about the bottles.
+It was a full day's walk back to Stoneharbour, along the same dunes, with the wet still in our boots. The ponies carried the heaviest of it, and our packs were still heavier than they had been coming out. On the way Caspian started thinking about the bottles.
 
 He had two of them. Archer had the other two. Caspian thought he might hand them in at the guild and say we had found them. He asked Wren about it on his watch, the first night back.
 
@@ -423,7 +423,7 @@ What if we just told the guild we'd found them, Caspian asked, and handed them i
 
 "You don't," Wren said. "You destroy them. It's what any good person would do."
 
-Caspian asked her what a sliver actually was. It was the life of a person, she said, or of a creature, bottled. It made you more powerful if you took it. It came at a cost.
+Caspian had been there when Skylar explained slivers at Dela's, and had not quite followed it. He asked Wren what one actually was. It was the life of a person, she said, or of a creature, bottled. It made you more powerful if you took it. It came at a cost.
 
 "What cost?"
 
@@ -467,4 +467,4 @@ Back in Stoneharbour, we made our report to Factor Slate. He did not look up str
 
 He signed it. It turned out Archer had no need to talk anything up at all.
 
-Out in the street, Caspian remembered Wren's news from the morning we left. Somewhere in Stoneharbour, someone had asked permission to do something to him, and we still didn't know what.
+Out in the street, Caspian remembered Wren's news from the morning we left. Somewhere in Stoneharbour, someone had asked permission to do something to him.

@@ -125,13 +125,13 @@ Then he worked out the money. Two gold a month each, he said, so sixteen between
 
 In the end Skylar said the honest thing was the only thing. "It's a pot that's magic," Moss said. Then he said he was going to put Fluffy outside. He did not sound like a man who was going to stay. He got up too fast, nearly knocked the stool over, and went out of the room as though the walls had got closer. Fluffy went with him. For a while after that he was not in the room.
 
-Cass came back from the kitchen before we could stand up properly. She put a bowl in front of each of us, as if we were the ones who needed looking after. She had already served Blane, she said, and she was so sorry we had come on such a morning. She gave second helpings to anyone who finished too quickly, which was Moss, again. Then she sat down herself and told us we were such kind people, and that was the worst part of it.
+Cass came back from the kitchen before we could stand up properly. She put a bowl in front of each of us, as if we were the ones who needed looking after. She had already served Blane, she said, and she was so sorry we had come on such a morning. She offered seconds to anyone who finished first. Then she sat down herself and told us we were such kind people, and that was the worst part of it.
 
 * * *
 
 We finished the count in the storeroom, all of us except Moss. The shelves ran to the ceiling, crowded with jars and tins, and the air was cold and stale. The bottle was on a shelf at the back. It was unlabelled and ordinary, the kind of bottle you would find at the back of any cook shop, and every one of us looked at it at the same moment.
 
-It reminded us of the woman in the warehouse, the one who had kept making us old. Skylar had put her down for good, and she had carried the head to the guild, and the guild had paid us our way out of the thieves' guild. Skylar said the bottle had the same feeling about it. Bad energy, she said. We all agreed, because we did.
+It reminded us of the woman in the tannery, the one who had kept making us old. Skylar had put her down for good, and had carried the head back to the guild. Skylar said the bottle had the same feeling about it. Bad energy, she said. We all agreed, because we did.
 
 Anders decided to ask Dela directly. He shut his eyes, reached into his own head, and spoke to her without a sound. It was strange to hear her voice in there, saying things nobody else could hear. Did she want them to log the bottle? Or could they just write it down as a random bottle, like all the others?
 
@@ -139,15 +139,13 @@ Anders decided to ask Dela directly. He shut his eyes, reached into his own head
 
 "Right," Anders said, out loud, to nobody. "We'll write it down as a random bottle. I'll bring one from the guild stores and swap it in, so you don't lose it."
 
-I didn't know that yet, but we would be carrying that bottle around for the rest of the day, like a debt nobody would take off our hands.
-
 Fenwick came running into the shop about then, coat flapping, with no notion of what he had walked into. Dela was serving someone a bowl, as she always was. He jumped onto a stool and started talking. Then he saw that everyone was a little bit down.
 
 "Fen," Skylar said. "This isn't a meal trip."
 
 "Slate asked us to escort Agent Blane here to serve a notice," Anders said. "A debt recovery. We'll fill you in."
 
-Fenwick looked at his bowl. He had pushed it away and was no longer hungry, he said. Dela had looked at him and asked whether he always ate her food, and whether it was not good any more. "It's lovely," Fenwick said. "I'm conflicted."
+Fenwick looked at his bowl, pushed it away and said he was no longer hungry. Dela looked at him. He always ate her food, she said. Was it no good? "It's lovely," Fenwick said. "I'm conflicted."
 
 Blane handed the satchel to Skylar. In it were the signed notice and the inventory. Take them back to the guild, Blane said, and she said it kindly. "It's paper," Skylar said, weighing it on her hip, and she was right. It was paper.
 
@@ -187,7 +185,7 @@ We were free to walk on with the other two, the man said, or to stay where we we
 
 "Then I'm happy to stay," Caspian said. "It's fair game, as far as I'm concerned."
 
-Anders stepped forward. He said that if we had taken so much from their organisation, it was only fair that they asked something back, and he took the plain knife out of its sheath. It looked like nothing. That was the joke, and he had clearly been waiting all morning to make it. "This is a healing knife," he said. "It heals you. It's very special."
+Anders stepped forward. He said that if we had taken so much from their organisation, it was only fair that they asked something back, and he took out the small knife he had kept from the tannery, the one that had put years on us. It looked like nothing. That was the joke, and he had clearly been waiting all morning to make it. "This is a healing knife," he said. "It heals you. It's very special."
 
 The man took the knife and threw it as far as he could.
 
@@ -199,7 +197,7 @@ The man turned back to Caspian. "This is your last chance to walk, friend," he s
 
 "I'm not much of a friend if I just let you take my friend away, am I?"
 
-"We're not taking them away," the man said. "They've never said they were taking anybody. They've said they want something. Give us something, or you can't pass."
+"We're not taking them away," the man said. "Nobody said we were taking anybody. We said we want something. Give us something, or you can't pass."
 
 Anders came back with the knife, dusty from the gutter, and held it out again. It was worth more than it looked, he said. The man said he had been to the market and could buy his own knives there, thank you, and threw it again. He did not want any of Anders' pretend knives, he said, and Anders had a fairly outrageous story and no chance of convincing anyone with it.
 
@@ -235,7 +233,7 @@ Anders said he was afraid so.
 
 We were back at the guild before long. The quartermaster took the inventory, then sent us along to the records clerk, Ilsabet Marrow. She took the ledger, turned it over, checked the front and back, and thanked us. We asked whether we were to take anything back to the agent. Nothing, she said, unless we had asked for the list of debts for the recovery. We had not.
 
-We ate at the guild that afternoon, at the long table by the wall, where nobody could see us going back to Dela's. Wren came over while most of us were eating. She asked whether we didn't normally eat at Dela's at lunchtime.
+We had lunch at the guild, at the long table by the wall, where nobody could see us going back to Dela's. Wren came over while most of us were eating. She asked whether we didn't normally eat at Dela's at lunchtime.
 
 "I don't think we're welcome at Dela's any more, Wren," Skylar said. "She got served with a debt recovery this morning."
 
@@ -261,11 +259,11 @@ Ilsabet Marrow adjusted the statement. The adjustment was real, she said, but it
 
 "Of course you can," Wren said.
 
-That was the easy part. We did not have the coin to do it, and we had just said so. Anders suggested putting the knife back on Dela's shelf and telling the guild it had been planted on her. Moss said that would end well for Dela. Anders agreed that it would. Nobody did it, and then the subject was dropped, and Anders looked for a while as though someone had taken his best idea and lost it.
+That was the easy part. We did not have the coin to do it, and we had just said so. Anders suggested putting the tannery knife on Dela's shelf and telling the guild it had been planted on her. Moss said that would end well for Dela. Anders agreed that it would. Nobody did it, and then the subject was dropped, and Anders looked for a while as though someone had taken his best idea and lost it.
 
 * * *
 
-We went back to Dela's for lunch that afternoon, because nobody could think of anywhere else to go. Anders had swapped the bottle on her shelf for the one he had bought. He had done it while she was busy at the stove, and the old one was inside his coat. Caspian went in first. "We've got some semi-good news," he said, "and it's still not the best news." Dela said she would hear it over her bowl.
+We went back to Dela's that afternoon and had a second lunch, because nobody could think of anywhere else to go. Anders had swapped the bottle on her shelf for the one he had bought. He had done it while she was busy at the stove, and the old one was inside his coat. Caspian went in first. "We've got some semi-good news," he said, "and it's still not the best news." Dela said she would hear it over her bowl.
 
 "I have a way to find the gold," Caspian said. Dela told him not to worry. She had an appointment in a couple of days with the memory-keeper in the market, and it would all be settled by then. She had a week to find the nineteen gold.
 
@@ -279,7 +277,7 @@ We went back to Dela's for lunch that afternoon, because nobody could think of a
 
 "I know," Dela said. "I'll do it."
 
-Skylar asked what we owed for lunch. "Three copper," Dela said, "for all of us." Moss had nothing on him, he said, just to be clear.
+Skylar asked what we owed for lunch. "Three copper," Dela said, "for all of you." Moss had nothing on him, he said, just to be clear.
 
 Then Dela took a silver coin out of her purse and pushed it across the counter at us. We pushed it back. She pushed it across again, harder. We had debts enough of our own, she said — we should spend what little we had on ourselves, not on her. It was all the coin she had left. Nobody argued with her after that.
 
@@ -301,7 +299,7 @@ It broke with a small, ordinary sound — nothing like what you'd expect from so
 
 * * *
 
-Moss went up the hill to the Anchor Light shrine on his own. The rest of us waited at the guild, and Anders waited with us, silent for the whole time, which was unusual enough that we noticed.
+Moss went up to the shrine on Shrine Hill on his own. The rest of us waited at the guild, and Anders waited with us, silent for the whole time, which was unusual enough that we noticed.
 
 When Moss came back down, he gave us the shrine's answer in as few words as he could. "The shrine can't take coin in payment," he said. "Its charter doesn't allow it. Donations, yes. But it only pays for things that help the shrine grow. Seed, food, farms." He rubbed the back of his neck. "But they'll help with Dela's ingredients, and send a regular shipment down to the cook shop. I asked if the box for the soup kitchen could come down for now. The keeper said no. It's Dela's say. You don't go against someone who's trying to do the right thing."
 
@@ -345,6 +343,6 @@ The rain had stopped by evening. The town had gone dark and wet, the kind of eve
 
 Moss said that was true, and we all agreed it was, and we all knew there had been other times it wasn't.
 
-Dela was quieter than usual, without her usual sharp tongue or her jokes. All afternoon she'd had to watch people pick through her accounts and argue about what she owed, and it had worn her down more than she let on. "Everyone's meals were a little colder," Moss said. Then he thought about it. "Only ours."
+Dela was quieter than usual, without her usual sharp tongue or her jokes. For two days people had picked through her shelves and her accounts and argued about what she owed, and it had worn her down more than she let on. "Everyone's meals were a little colder," Moss said. Then he thought about it. "Only ours."
 
 We ate them anyway. She would have been hurt if we hadn't.

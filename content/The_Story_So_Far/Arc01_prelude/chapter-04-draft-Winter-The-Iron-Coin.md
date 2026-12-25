@@ -13,7 +13,7 @@ Two winters later we found out, and the answer came with a price on it, written 
 
 Two winters. That's the whole of it, and I could tell you almost nothing about the first one. What I remember is small and stupid and mine: Fenwick got a bakery apprenticeship and came home smelling of yeast for a year; Moss stopped being the tallest of us by accident and started being the tallest of us on purpose; Skylar learnt to do a thing with her hands that made the air go cold, and practised it on us, constantly, until we stopped flinching. Wren was no longer the village terror, which is not the same as calm. She still slept in the cubby some nights and at the shrine on others, and if you wanted to know anything at all about anyone in Amble, she was still the one you asked.
 
-The apprenticeships were real by then — not the pretend kind, not the ones the adults invented to keep us out from underfoot. We had masters, and a bad week's work behind us, and a few coppers each to show for it. And that winter, for the first time in our lives, we were allowed into the tavern.
+The apprenticeships were real by then — not the pretend kind, not the ones the adults invented to keep us out from underfoot. We had masters, and a bad week's work behind us, and a few coppers each to show for it. And that winter, for the first time in our lives, we were allowed to stay in the tavern.
 
 Not to drink — let's be honest about the size of the victory. We were allowed to sit at a table by the fire like people, and eat hot food out of the kitchen, and be spoken to by adults as though our answers might be worth the time it took to hear them. After eight years of being shooed out of doorways, it felt enormous.
 
@@ -139,7 +139,7 @@ There was one thing that might help, she said, and she said it like a woman repe
 
 She was going to stay, she said, when someone asked whether she oughtn't get out. This was her home, and Mother Yela was the one who'd set her up in the first place, and she was staying to look after her. Then she went out to the wood heap for more wood, because she'd been awake for a day and a half and there was nothing else useful left to do.
 
-I didn't know that yet, standing in that room. But nobody in Amble was ever again offered a clean way out of this and turned it down for a good reason. Nell was the last.
+Nobody in Amble was ever again offered a clean way out of this and turned it down for a good reason. Nell was the last.
 
 * * *
 
@@ -185,19 +185,61 @@ We went back to the tavern and worked the room instead. The barkeep remembered t
 
 We watched him and Thale arguing about something across the room. Twice.
 
-None of us could prove a thing. All of us were certain. There is a particular kind of anger that comes from being sixteen and right and completely unable to do anything about it, and by the second morning, with the count of the sick going up and Nell working herself into the ground and the roads frozen shut, that anger had turned into a plan.
+In the middle of that afternoon Wren came into the inn, and we could see from the door that something had happened.
+
+"She's dead," Wren said, and burst into tears.
+
+Moss got to her first and wrapped her up in a hug, and Anders hugged whatever part of her he could reach. Mother Yela had gone the same day as Old Corr, in the bed we'd carried her to. Some of the adults came over to comfort Wren, and she didn't answer them. Her mother had died when she was eleven, and Mother Yela had taken her in, and now that was gone as well. She went up to her place in the bell loft after that, and we didn't see her for days. I would like to be able to say that one of us went up.
+
+The count got higher every morning. Old Rowan caught it, and Moss went and sat with him.
+
+"You weren't my best students," Rowan told him, meaning Caspian as well.
+
+"We were your only students," said Moss.
+
+"If you cure me, I'd say you're a good student," Rowan said. "But you're not going to."
+
+Within a few days he had stopped answering anybody. Moss's elder sister had it, and she was eighteen. Fenwick's brother and sister both had it. Then one morning there was a faint tinge of grey on Fenwick's own skin, and we remembered that what Nell had said about children was unaffected *or slower*.
+
+None of us could prove a thing. All of us were certain. There is a particular kind of anger that comes from being sixteen and right and completely unable to do anything about it, and with the count of the sick going up and Nell working herself into the ground and the roads frozen shut, that anger had turned into a plan.
 
 * * *
 
-Marek and Thale had a guest room upstairs at the inn. The first attempt to get up there was so bad it doesn't deserve the word attempt. After that we did it properly, which is to say we finally did it as Wren had been telling us to for two days, because Wren had spent her entire life getting into places she wasn't wanted and had frankly been waiting for the rest of us to catch up.
+Marek and Thale had a guest room upstairs at the inn. The first attempt to get up there was Anders on the stairs, while Moss stood at the bottom making himself as large as possible. Marek walked around him. Upstairs Anders found four doors, all of them locked, and then he found Marek, and told him he'd been looking for the toilet.
 
-Anders and Wren went up the outside wall. Moss and Bram braced them at the bottom and stood ready to catch anything that came down. Fenwick went inside to the bar and did an extremely loud impression of a boy trying to steal beer, which required no acting whatsoever and which drew every eye in the room. Caspian, who is pale enough to disappear against snow, took the front as lookout with Skylar alongside him.
+"There's a toilet down here," Marek said, and brought him back to the rest of us. He didn't shout.
+
+"You're not going to get a pearl," he said. "You know, and I know, it's a very valuable object. I'm sorry, but that's just the way life works. The rich can afford things, and the poor can't."
+
+Anders asked him who was going to look after us when every adult in the town was gone.
+
+"They won't all die," Marek said. "Normally only about seventy or eighty per cent."
+
+Then the weather began to break. We came down to breakfast and heard that Marek and Thale would probably be able to leave that afternoon, and whatever they had up there would be leaving with them. Bram, whose cough had finally gone, said that Wren was good at sneaking. We found her in the bell loft.
+
+"What do you want?" she said.
+
+We told her we wanted to break into Marek's room, because we thought he might have the pearl.
+
+"How long have you known?"
+
+Almost a week, we said. We hadn't known. We'd suspected.
+
+"What?" said Wren. "So we could have had a cure a week ago?"
+
+Somebody asked how long it was since Mother Yela had died.
+
+"About four days," she said.
+
+She wanted to know why we wouldn't wait until it was dark, and we told her they were leaving. "So we've got to do it now," she said. She came down out of the loft, and after that we did it properly, which is to say we did it Wren's way, up the outside and in through a window. It was ten o'clock in the morning.
+
+Anders and Wren went up the wall. Moss and Bram braced them at the bottom and stood ready to catch anything that came down. Fenwick went inside to the bar and did an extremely loud impression of a boy trying to steal beer, which required no acting whatsoever and which drew every eye in the room. Later, when somebody came along the path who was about to look up, he got in their way and burst into tears, and I have never asked him how much acting that took. Caspian, who is pale enough to disappear against snow, took the front as lookout with Skylar alongside him.
 
 The window was iced shut, and they chipped at it, one and then the other, until Wren got a nail under the frame and it gave.
 
-Inside there was a table, and a side drawer in the table, and a small carved chest sitting in the drawer. And then a large blaring noise started up, and did not stop, and Wren stood frozen with her hands over her ears. She was thirteen. None of us had thought for a second that a guild man might ward his own room. She got hold of the chest and threw it out of the window to Moss standing below, and then both of them came out after it, and we ran.
+Inside there was a table, and Wren found the side drawer in the table, and a small carved chest sitting in the drawer. Anders picked it up. And then a large blaring noise started up, and did not stop, and Wren stood frozen with her hands over her ears. She was fifteen. None of us had thought for a second that a guild man might ward his own room. Anders threw the chest out of the window to Moss standing below, and then both of them came out after it, and we ran.
 
-At the cubby, in the dark, we got it open. There was a pearl inside.
+At the cubby we got it open. There was a pearl inside.
 
 I have thought a great deal since about how quiet all of us went, and how briefly.
 
@@ -205,11 +247,17 @@ I have thought a great deal since about how quiet all of us went, and how briefl
 
 Everything after that happened in about four minutes, and I can only give it to you in pieces. Moss took the pearl and ran for Nell's house, because Nell was the only one of us who'd know what to do with it. Anders stayed at the cubby with the empty box, being loud, being obvious, being a decoy. Neither of those plans survived contact with two grown men who had been robbed.
 
-Marek and Thale came after us. They were not remotely slow, and they were not remotely amateur, and Thale started casting — and Moss stopped mid-stride as though the snow itself had closed around his legs.
+Marek and Thale came after us. They were not remotely slow, and they were not remotely amateur, and Marek started casting — and Moss, who had got as far as Nell's doorway, stopped as though the ground itself had closed around his legs.
 
-Brambleback went for Thale while Moss was still held, because that is what Brambleback does and has always done, and Thale put a dagger into him without breaking stride and the goat went down in the snow. I want to say plainly that we all thought that was the end of him. It wasn't — Moss called him back, later, the way he always could, and Brambleback has been aggressively present at every disaster since. But for about a minute in the dark none of us knew that, and Moss made a sound I have not heard from him before or since.
+Brambleback went for Thale while Moss was still held, because that is what Brambleback does and has always done, and Thale put a dagger into him without breaking stride and the goat went down in the snow. I want to say plainly that we all thought that was the end of him. It wasn't — Moss called him back, later, the way he always could, and Brambleback has been aggressively present at every disaster since. But for about a minute none of us knew that, and Moss made a sound I have not heard from him before or since.
 
-Moss went down himself a moment later, and I remember the sound of that more clearly than anything else in the four minutes. Anders got to him and got the pearl out of his hand and went through Nell's house and out the back door with Thale shouting behind him — *watch those bolts* — and kept going, downhill, towards the middle of the village where the well is.
+Fenwick hit Marek with the rolling pin. It clunked into his leather armour. Marek looked at him and sighed, and let the spell go, and punched him, and Fenwick got up and put his fists out and asked if it was fisticuffs he wanted.
+
+Anders got to Moss and got the pearl out of his hand and went through Nell's house and out the back door. Moss stayed where he was, to hold the doorway, and Thale put him down, and I remember the sound of that more clearly than anything else in the four minutes.
+
+"Stop!" Marek shouted after Anders. "That pearl is Guild property!" He threw bolts of fire at Anders's back, and every one of them missed and hit the door, and while he was doing it he looked at Fenwick and winked.
+
+*Watch those bolts!* Thale shouted at him. Anders kept going, downhill, towards the middle of the village where the well is.
 
 Old Piper's stupid story. That is what was in Anders' head. A blind drunk's tall tale about a well, told for a free drink, that not one of us had believed.
 
@@ -225,11 +273,11 @@ Then he told us it would only last a day, and went jogging after Thale — and F
 
 * * *
 
-There is no clean way to tell this next part, so I'll just tell it. We ran the water. All of us, back and forth from the well in the dark and the snow with buckets and pots and whatever would hold it, to the inn first where most of the sick had been gathered, and then out to the houses. Fenwick got to his own front door and found his mother alive when he'd already privately buried her, and said *hey Mum* in a voice that I am told did not sound like his. Moss went for his family. There was a list, and everyone had one, and everybody's list had an order to it that nobody discussed then or afterwards.
+There is no clean way to tell this next part, so I'll just tell it. We ran the water. All of us, back and forth from the well in the snow with buckets and pots and whatever would hold it, to the inn first where most of the sick had been gathered, and then out to the houses. Fenwick got to his own front door and found his mother alive when he'd already privately buried her, and said *hey Mum* in a voice that I am told did not sound like his. Moss went for his sister, and then for Old Rowan. There was a list, and everyone had one, and everybody's list had an order to it that nobody discussed then or afterwards.
 
-The water worked, and it saved the village. Whatever else is true about that night, that is true: Amble is still there because a drunk told a story and a sixteen-year-old halfling did something stupid with it.
+The water worked, and it saved the village, and Fenwick with it. Whatever else is true about that day, that is true: Amble is still there because a drunk told a story and a sixteen-year-old halfling did something stupid with it.
 
-It did not bring back anyone who had already gone.
+It did not bring back anyone who had already gone. It came four days too late for Mother Yela.
 
 Some people we saved and some people had already died, and the difference between the two groups came down to a matter of hours, and there was nothing in it that made any sense or served any purpose. Fenwick got to his mother in time. Bram's father survived too. Nobody had put him near the top of anyone's list, and nobody had left him off it either, and I want that recorded, because we were sixteen and it would have been very easy to go the other way and we didn't.
 
@@ -239,19 +287,33 @@ By morning most of the village was going to live.
 
 They would come for us that evening, and we knew it, and we spent that evening — the last free hours of our lives — sitting up in the cubby arguing about it. Anders wanted to run. Leave Amble, that night, all of us. He was talked out of it by the observation that six teenagers with no supplies would last about a day and a half in that weather. Then he suggested poisoning Thale with plague dust, assuming anyone could actually get their hands on any, and after that he suggested charging the guild twenty thousand gold for the privilege of drinking out of our well, and it was Moss, in the end, who said we should just explain ourselves. Which was, he pointed out, easier.
 
-We already knew what was coming. Anders said it out loud: *the guild's going to want recompense for what we did.* And then: *how are we going to pay them back?* And then, into the dark, the thing that decided the next seven years of all our lives — *we could offer to work for them.*
+Fenwick told us about the wink, and that Marek had pulled his punches. None of us knew what to do with that. But we already knew what was coming. Anders said it out loud: *the guild's going to want recompense for what we did.* And then: *how are we going to pay them back?* And then, into the dark, the thing that decided the next seven years of all our lives — *we could offer to work for them.*
 
 We slept on it. In the morning one of Moss's siblings came up to the cubby to tell us we were wanted at the inn.
 
-There were a lot of people outside it. Our families were there, with what I can only describe as conflicted faces, and the council was inside, and so were Marek and Thale. Thale did the talking, and his manner made it clear he had done this before, in other villages, to other people's children.
+There were a lot of people outside it. Those of our families who could stand were there, with what I can only describe as conflicted faces, and the council was inside, and so were Marek and Thale. Thale did the talking, and his manner made it clear he had done this before, in other villages, to other people's children.
 
 His colleague had been transporting an item of significant value on the guild's behalf. It had been intended for a town — a large town — which needed it to save a great many people. The town had paid for it. That was the part he came back to. *They had paid for it, most importantly.* And we had used it, and we had not paid for it.
 
-Fenwick asked whether there was no price on human life. Moss answered before Thale could, and said yes, there was, and it was twenty to thirty thousand gold, and we'd established that two days ago.
+Fenwick asked whether there was no price on human life. Moss answered before Thale could, and said yes, there was, and it was twenty to thirty thousand gold, and we'd established that days ago.
 
 The village could not pay. It was, Thale said, beyond the village's capacity to compensate the guild in coin.
 
-So they indentured us instead. Seven years, six of us, to be discharged in full by our labour, subject to service credits and penalties and any further debts incurred under the guild schedule — a phrase he read out without looking up. Seven hundred and fifty gold apiece on the books, and the seven years to work off what the books did not say.
+So they indentured us instead. Seven years, six of us, to be discharged in full by our labour, subject to service credits and penalties and any further debts incurred under the guild schedule — a phrase he read out without looking up. Seven hundred and fifty gold apiece on the books, and the seven years to work off what the books did not say. His colleague, he said, would handle the paperwork.
+
+"What is that tiefling doing here?" Thale said then — not to her, to the room, in the tone of a man noticing a draught.
+
+I had honestly never heard anyone say it out loud. Wren has small horns, small enough that her hair covers most of them, and a tail she has never once made any effort to hide, and she had been Mara's girl and then Mother Yela's girl and then ours, and in all the years we'd lived three hundred feet from her nobody in Amble had ever thought it worth remarking on. A man from outside took one look across a crowded room and led with it. That was the first lesson the wider world taught us, and it took about four seconds, and we had not even left yet.
+
+"You're not part of this group," he told her.
+
+"Yes, I am," said Wren.
+
+She hadn't been named, he said. She hadn't been released by her guardian.
+
+"She is dead," Moss said.
+
+"Well," said Thale, "I guess she's lucky, then." He meant Wren. He meant that with no guardian there was nobody to sign for her. She was standing right beside us when he said it, and I have never asked her about it and I never will.
 
 Anders asked what would happen to that town, whether they'd get another one, and Thale said probably not — and then, pleasantly, without looking up from the paperwork: "Don't worry. It's only a town of ten thousand people."
 
@@ -259,27 +321,21 @@ Amble is three hundred.
 
 I want to be honest about the arithmetic, because we have all done it since, separately, lying awake. Ten thousand against three hundred. There is no version of that sum where we come out of it clean, and there is no version where I can tell you we would have chosen differently, and I have stopped expecting those two facts to resolve into each other.
 
-Fenwick said he'd always been told not to sign anything he couldn't understand fully, and asked whether we could simply decline. "I don't think you really get a choice," Marek said, and Fenwick said that made it an illusion, and Marek agreed that it did, and added that if we didn't sign it then somebody else would be signing it on our behalf. Our parents already had. They'd had no choice either.
+Marek was sitting at a table with the contracts. Fenwick said he'd always been told not to sign anything he couldn't understand fully, and asked whether we could simply decline. "I don't think you really get a choice," Marek said, and Fenwick said that made it an illusion, and Marek agreed that it did, and added that if we didn't sign it then somebody else would be signing it on our behalf. Our parents already had. They'd had no choice either.
 
-Caspian went first, because Moss nominated him as the ringleader and nobody argued, and then Archer, and then Skylar, and then the rest of us. Thale told each of us to show a shoulder. He had a stamp, and the stamp was hot, and an iron coin burned itself into the skin of every one of us in turn. Moss screamed. Anders yelled and then signed, and a small magical light passed over the contract as he did it, sealing whatever it was we had just agreed to.
+Marek asked who was going first. Moss nominated Caspian, as the ringleader, and then Archer, and then Skylar, and while he was still going Anders said he'd go first. "Show us your shoulder," Marek said. He had a stamp, and the stamp was hot, and an iron coin burned itself into the skin of every one of us in turn. Anders yelled and then signed, and a small magical light passed over the contract as he did it, sealing whatever it was we had just agreed to. Moss was next, and he screamed.
 
-Fenwick, sixteen and freshly branded, asked Thale whether the brand came in a smaller size. "It's good that you can keep your sense of humour," Thale told him. "You'll need it where you're going."
+Fenwick, sixteen and about to be branded, asked Marek whether the brand came in a smaller size. "It's good that you can keep your sense of humour," Marek told him. "You'll need it where you're going."
 
 ![[chapter-04-the-branding-ignoremd.jpeg|An iron coin, burned into the shoulder|750]]
 
-Then Wren came through the crowd and demanded to join the guild.
+Then Wren came through the crowd to the table and demanded to join the guild.
 
-"What is that tiefling doing here?" Thale said — not to her, to the room, in the tone of a man noticing a draught.
+Marek told her she'd had nothing to do with it. She wasn't part of the indenture.
 
-I had honestly never heard anyone say it out loud. Wren has small horns, small enough that her hair covers most of them, and a tail she has never once made any effort to hide, and she had been Mara's girl and then Mother Yela's girl and then ours, and in sixteen years of living three hundred feet from her nobody in Amble had ever thought it worth remarking on. A man from outside took one look across a crowded room and led with it. That was the first lesson the wider world taught us, and it took about four seconds, and we had not even left yet.
+"I don't care," Wren said. "Mother Yela's dead. I've got nothing. My mum died years ago. I've got nothing left."
 
-He told her she wasn't part of this. She hadn't been named. She hadn't been released by her guardian.
-
-"Mother Yela's dead," Wren said.
-
-I did not know that. None of us knew that. She had died sometime in the night, in the bed we'd carried her to, and Wren had been sitting in a room with us for an hour and had not said, and I have never asked her why and I never will.
-
-"I've got nothing," Wren said. "My mum died years ago. I've got nothing left."
+"Well, you can join," Marek said. "But you won't be indentured."
 
 So they let her in. Not indentured — she hadn't cost them anything. She keeps what she earns. They handed her a small iron coin instead of burning one into her, and she signed her name, and she was the only one of the seven of us who walked into that guild free.
 

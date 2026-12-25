@@ -11,7 +11,7 @@ Nobody had slept more than a few hours. We had spent the night in a blind watchi
 
 We had two leads. One was the warehouse in the Low Quay, where the crates from the landing had gone. The other was the tavern in the Ropewalks, where Caspian had watched a wagon unload. Caspian favoured the warehouse. If a few of us made a distraction, he said, one of us could slip in at the back and look around, and he had taken up the shape of a rat for the purpose, or a mouse, something small enough that no one would look twice. Moss said he thought we were back at the wrong tree. But if that was where the party was heading, he would come.
 
-We went over what the merchants wanted, since it had drifted a little in the telling. The merchants suspected charms. They wanted to know who was bringing them in, when the next shipment would land, and where it all came from. It was not enough to find out what was in the crates.
+Even if we opened a crate and found charms in it, the merchants would still want to know who'd brought them in, where from, and when the next lot was due.
 
 The Ropewalks were a problem. We were known there, though not barred, and half of us were not welcome at all. Three could walk in and three could not. Moss was one of the three, for reasons everyone knew. Anders was another, and Archer a third, for reasons of their own, though Archer was laid up with a fever and wouldn't be going anywhere. Moss said he would go as a spider and ride on Anders, so that when it went wrong, as it usually did, Anders would have some backup. Caspian had offered Fenwick's hat. Moss preferred Anders.
 
@@ -25,9 +25,9 @@ At Dela's we found the usual faces. Dela was behind the counter and Toby was wip
 
 Lunch was good. Afterwards we watched Nessa take off her apron, say goodbye to Dela and yawn, as anyone would after a late night on a riverbank.
 
-Anders raised the subject of kidnapping, as Anders would. We might follow her home, he said, and take her out of her house after dark. Skylar said that would warn the whole ring as loudly as a bell. We would have to hold on to her somewhere afterwards, where she couldn't learn who we were, and it was not worth the trouble. The idea was put down again, not for the first time.
+Anders suggested following Nessa home and taking her there after dark. Skylar said the whole ring would know by morning.
 
-We were still talking when Skylar got up and left. She told us later that she'd said so, and that she'd stood up and walked out of the door a few steps behind Nessa. We had been too busy discussing kidnapping to notice. She followed Nessa through the streets towards the Low Quay, keeping well back. Nessa never looked round. At the end of the road she went into the Anchor Light, the shrine whose lamp had flashed across the water the night before, where Ysolt was keeper. Skylar found a shady spot out of the way, opened her sketchbook, and settled in to see how long she would be.
+We were still talking when Skylar got up and left. She told us later she'd said where she was going. She followed Nessa out into the street and kept well back as they made their way towards the Low Quay. Nessa never looked round. At the end of the road she went into the Anchor Light, the shrine whose lamp had flashed across the water two nights before, where Ysolt was keeper. Skylar found a shady spot out of the way, opened her sketchbook, and settled in to see how long she would be.
 
 Back at Dela's, Anders asked about the house where Nessa and Jory had lived. Somebody else was in it now. Then he asked Dela why Nessa looked so tired. It was her training, Dela said. Nessa was learning healing from Ysolt at the Anchor Light, and everyone knew that was what Ysolt was good at. She helped people.
 
@@ -269,7 +269,7 @@ It was not an invitation. But he led Anders to a tavern, a perfectly decent one,
 
 "Acquaintances," Anders said.
 
-"We were down at the river mouth last night," Peter said.
+"We were down at the river mouth the other night," Peter said.
 
 "It's a shame the only one we know is you." Peter turned his mug. "There was a box that went missing. You wouldn't happen to know anything about that?"
 
@@ -361,7 +361,7 @@ We had no leads. We had a guild-mess supper behind us and nothing in front. The 
 
 Someone observed that the guild cared a great deal about a fifteen-gold charm missing its duty, and not at all about six hundred gold of slivers going down Moss's throat. At the guild, morals mattered less than the contract.
 
-The ideas came in a heap. We could take six hundred gold to Peter and ask him about the smugglers, if we ever found six hundred gold. We could take out a second loan, and learn that the guild did not allow it. We could ask the merchants who had stopped buying charms. We could go back to the beginning, and kidnap Nessa. Moss wanted to go and find Jack, or Blake, whichever of them it had been that hit Fenwick so hard, and Skylar reminded him that it had been two on one and that Fenwick had been knocked out, and he might want to reconsider.
+The ideas came in a heap. We could take six hundred gold to Peter and ask him about the smugglers, if we ever found six hundred gold. We could take out a second loan, and learn that the guild did not allow it. We could ask the merchants who had stopped buying charms. Moss wanted to go and find Jack, or Blake, whichever of them it had been that hit Fenwick so hard, and Skylar reminded him that it had been two on one and that Fenwick had been knocked out, and he might want to reconsider.
 
 Slate, we knew, would ask the one thing we could not answer, which was when the next shipment was coming. We still had no idea.
 
@@ -371,13 +371,13 @@ Wren found us at the guild that evening. She looked us over once, and said we lo
 
 She had been down there asking. She had a meeting that night, with contacts, she said, and would not say more. We could not think what contacts she meant. She went off before we could ask.
 
-When she came back, she had it. She'd found out what they were doing. They smuggled in the cheap goods first, fishing tackle and the like, to see whether the route was safe. The charms would come on the next shipment, which was tomorrow night. They were bound to be nervous after today, and there would be more men guarding it.
+When she came back, she had it. She'd found out what they were doing. They smuggled in the cheap goods first, fishing tackle and the like, to see whether the route was safe. The charms would come on the next shipment. They were bound to be nervous after today, and there would be more men guarding it.
 
 "The charms are here already?" one of us asked.
 
 "The shipment's waiting to be delivered," Wren said. "The ship should be arriving." That was how she put it.
 
-Then we understood. The wagon at the river mouth, with Peter and his crossbows, and the warehouse full of tackle and tea, had both been smugglers, and neither was the one we'd been hired to find. It was nobody's fault but bad luck, since Slate had sent us to a landing where two lots happened to come in on the same night. We had learned a good deal, though not what we were meant to.
+Then we understood. The wagon at the river mouth, with Peter and his crossbows, and the warehouse full of tackle and tea, had both been smugglers, but only the warehouse was our job, and its charms hadn't come in yet. Peter's lot had charms too, as he'd told us himself, but they were expensive ones, and the merchants didn't sell that sort and so didn't care about them. The Low Quay's were the everyday kind that poor people relied on. The merchants did sell those, for a good deal more, and they were paying us to stop anyone selling them for less. It was nobody's fault but bad luck, since Slate had sent us to a landing where two lots happened to come in on the same night. We had learned a good deal, though it had taken Wren to tell us which part of it mattered.
 
 Skylar said that next time we saw Slate, she was going to be perfectly frank. For the stealthy jobs, send Wren. For the killing jobs, send us.
 
@@ -385,7 +385,7 @@ Skylar said that next time we saw Slate, she was going to be perfectly frank. Fo
 
 Slate heard us in his office, behind his desk. He asked if anyone wanted an apple. Moss took one. Slate listened to all of it, Wren's news too, with an expression nobody could read. When we'd finished, he said, "Good work."
 
-"Rest up tomorrow," he said. "If they're landing tomorrow night, I need you to do the sting."
+He told us to get some rest. When the charms landed, he wanted us to do the sting.
 
 "Are you sure?" somebody said. "We tried to do a sting, and we got the stuffing knocked out of us."
 
@@ -405,7 +405,7 @@ Skylar said she'd only wanted to be sure. Slate said he was well aware of that, 
 
 * * *
 
-We were told to sleep, and that was an instruction we all liked. It was night by then. The sting was tomorrow, not tonight, so there was nothing left but to lie down in our own bunks and let the day fall off us.
+We were told to sleep, and that was an instruction we all liked. It was night by then. We could finally lie down in our own bunks and let the day fall off us.
 
 Everybody got a full night's rest except Moss.
 

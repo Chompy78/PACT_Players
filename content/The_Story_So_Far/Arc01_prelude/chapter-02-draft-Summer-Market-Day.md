@@ -47,23 +47,33 @@ Not the ordinary bells. The wrong ones — fast, panicked, the kind that meant s
 
 We watched from Caspian's tree. Five adventurers went out to meet two trolls at the wood line. It was ugly. Old Piper, who told tales in the tavern for coin, made a ballad of it afterward. One of the fighters got thrown clean across the clearing with his chest opened up before anyone could blink. A healer's hands lit up gold and closed it again. Someone's magic came out in sparks instead of fire, hitting a troll four times before it noticed. And then the one everyone was shouting for — Captain Vesk, sword too big for anyone sensible to carry — walked up to the second troll like he was annoyed at it, and nearly took its arm off in one motion.
 
-Caspian shot an arrow from the tree. Missed by a mile. Missed again. Got told off by name, in front of everyone, by an adult who definitely used to be a child once and had clearly forgotten it.
+Caspian shot an arrow from the tree. Missed by a mile. *Caspian, stop it!* somebody yelled, in front of everyone — an adult who definitely used to be a child once and had clearly forgotten it. By then he'd let go of the second one, and the second one hit. It stuck in the troll for about a breath. Then the skin pushed it back out and closed over the hole.
+
+"Wow," Caspian said. "You don't see that every day."
 
 ![[chapter-02-children-tree-troll-battle-ignoremd.jpeg|Watching the troll battle from Caspian's tree|750]]
 
 It ended, eventually, and it was a mess by the time it did. There was a lot of blood that wasn't ours and a smell that stayed with us longer than the memory did. One boy near us said he was leaving Amble the day he turned old enough. I didn't say anything. I didn't need to. We were all thinking it.
 
-Afterward we did what children do after something enormous happens near them — we asked the nearest adult stupid questions. The wizard told Skylar magic cost five hundred gold a year to learn properly, in a city none of us had ever seen the name of written down. Fenwick offered an adventurer a dozen loaves of bread to take him on. He was told, kindly, to go practise on something his own size first. He took that as a yes.
+Afterward we did what children do after something enormous happens near them — we asked the nearest adult stupid questions. The wizard told Skylar magic cost five hundred gold a year to learn properly, in a city none of us had ever seen the name of written down. Anders asked one of them how he'd joined the Guild. "You don't want to join the Guild, kid," he said. "You've got a pretty good gig here. Just enjoy it." Fenwick offered a dozen loaves of bread to be taken on, and showed them his rolling pin.
 
-Nobody charged the village a copper for the trolls. Marek made sure of that, and one of the elders looked so relieved it was almost funny — grown-ups aren't supposed to look scared, and for a second, he did.
+"Why don't you practise beating up something big, like him?" the man said, and pointed at Moss. "We're here next year. Show us what you can do."
 
-We didn't know it yet, but that was the day Amble stopped being the whole world. The village was the same one it had been that morning. We'd just seen, for the first time, how much of the world was somewhere else.
+Fenwick took that as a yes.
+
+One of the farmers, who was an elder as well, asked Captain Vesk how much this was going to cost us. "Don't worry," he was told. "It's paid for." He looked so relieved it was almost funny — grown-ups aren't supposed to look scared, and for a second, he did.
+
+That was the day Amble stopped being the whole world. The village was the same one it had been that morning. We'd just seen, for the first time, how much of the world was somewhere else.
 
 * * *
 
-The rest of the market went back to being a market, once the excitement had burned off. Moss drifted toward the herb stall and came back thinking about apprenticeships, torn between the farm and something that smelled less like manure. Skylar found the curio seller and asked about magic until he ran out of patient answers. Fenwick tried Marek again and was, gently, ignored — Marek only passed through now and then, and by the next visit he never remembered anyone's name. Fenwick took that personally. Fenwick took most things personally.
+The rest of the market went back to being a market, once the excitement had burned off. Moss drifted toward the herb stall and came back thinking about apprenticeships, torn between the farm and something that smelled less like manure. Then he stopped to admire a very large turnip, and Fenwick, who had started practising, hit him across the back of the knee with the rolling pin. They rolled in the dust until Moss got him up onto a shoulder, told him to be quiet, and put him down again. "You get one," Moss said. Skylar found the curio seller and asked about magic until he ran out of patient answers. Fenwick tried Marek again and was, gently, ignored — Marek only passed through now and then, and by the next visit he never remembered anyone's name. Fenwick took that personally. Fenwick took most things personally.
 
-Anders found Bram loading sacks alone, because Bram's father was somewhere being useless, and helped without being asked. That was the year we started noticing things about Bram we hadn't noticed at eight — that he worked harder than anyone gave him credit for, that he flinched less than he used to, that when he finally told us he wanted to join the Guild, the reason wasn't glory.
+After lunch Old Piper had a crowd outside the tavern. We got there late, halfway into one about some other town, long before our grandparents were alive. The grey sickness came, he said. It took the grown folk first and left the little ones wandering. There was dust on the sheets. People forgot their families, and then they forgot who they were, and no medicine touched it. Then someone brought a pearl and dropped it in the well, and the whole town drank, and the grey just fell away from them. Some said the pearl was black and some said it was white. Piper said black sounded better.
+
+"A pearl's worth more than a whole village, to be honest, isn't it?" he said, and waited for the coins. There weren't any. He told the lot of them he was going to stop telling stories, and sat down with his mug, and we went to mind our parents' stalls.
+
+That morning, before the trolls, Bram had asked if we'd help him unload a cart full of sacks, because his father was somewhere being useless. Anders offered, and then decided he'd rather go with Wren. That was the year we started noticing things about Bram we hadn't noticed at eight — that he worked harder than anyone gave him credit for, that he flinched less than he used to, that when he finally told us he wanted to join the Guild, the reason wasn't glory.
 
 *Anything's better than living in Amble*, he said. He didn't say the rest of it. He didn't have to.
 
@@ -85,7 +95,25 @@ The thief didn't get far after that. Enough adults had noticed by then that he t
 
 Wren got sweets bought for her by three different relieved strangers before the afternoon was out. Caspian and Skylar both came away scraped and bruised, each with a story they'd tell forever, and neither of them minded much which one they'd got.
 
-Councilman Pike showed up not long after to check the stalls were packed properly, and somehow found time to lecture Bram about respect while saying nothing to anyone else. Wren called him a goody-two-shoes to his back, quietly, and none of us disagreed.
+Skylar went to ask Marek if the Guild knew anything about the thief. Just a common one, he said, and no, he hadn't seen what happened. Anders had come up behind her.
+
+"That's rubbish, Marek," he said. "I yelled out at you and you did nothing."
+
+Skylar took a small step away from him. Marek told her she didn't want to become an adventurer. "You don't want to become like him either," Anders said. "It doesn't help people." Skylar took another step.
+
+Marek said nothing at all. Anders looked down, and he was covered in a thin film of grease.
+
+"Did you do this?"
+
+"What are you talking about?" Marek said. "I think you need to go and have a bath."
+
+Anders left. He fell over three times before he was clear of the stalls. Skylar waited until he was far enough away. "Was that you?" she said. "That was kind of cool. Can you teach me how to do that?" Marek said he wasn't around much, but he knew someone in the village who could, and he'd put in a good word.
+
+Later, when the stalls were being packed away, Wren hissed at us to hide and we bolted after her. It was Councilman Pike, checking everyone had done it properly. He'd been on her back for ages, she said. Why wasn't she helping Mother Yela enough? Why was she being mean to Bram? Bram was a good person. Bram, according to Wren, was a goody-two-shoes. He was everyone's favourite, and he could carry anything, and he had the poor awful dad.
+
+"At least he's still got a dad," she said. "More than I can say."
+
+Skylar said maybe Bram had a crush on her. Wren said he was two years older than her and that was just wrong.
 
 Nobody set out that afternoon to be brave about anything. It happened to us because we were in the wrong place with the wrong amount of courage and not enough sense to leave.
 
@@ -101,17 +129,25 @@ Being quiet was never going to happen. Not with a Goliath among us, and a halfli
 
 Something bit Anders' ankle before we'd even reached the door. Then it bit Skylar. Then we were standing in the dark counting rats — four, then more than four, then too many to count — and none of us were landing a hit on anything. Fenwick got one with a rolling pin, which felt, at the time, like the only victory available to us.
 
-Skylar threw the lantern.
+The rats were coming out of the shed, so Skylar threw the lantern at the shed.
 
-I want to say there was a plan behind it. There wasn't. There was a rat on her ankle and a lantern in her hand and twelve years of never once having thought that far ahead.
+"Burn them," she said.
 
-It hit the side of the shed instead of the rats, and the shed — old, dry, exactly as flammable as an old dry shed left alone for years tends to be — caught immediately. What had been a handful of rats became every rat the shed had ever held, pouring out in every direction at once, and we did the only sensible thing anyone in that situation has ever done. We ran.
+That was the whole of the plan. There was a rat on her ankle and a lantern in her hand and twelve years of never once having thought any further ahead than that.
+
+It smashed against the side, and the shed — old, dry, exactly as flammable as an old dry shed left alone for years tends to be — caught immediately. What had been a handful of rats became every rat the shed had ever held, pouring out in every direction at once, and we did the only sensible thing anyone in that situation has ever done. We ran.
 
 ![[chapter-02-cart-shed-ignoremd.jpeg|The old cart shed, before the fire|750]]
 
-Skylar went straight home and got into bed still smelling of smoke, which fooled nobody. Her brother knew. Her sister knew. Everybody's little brother, it turned out, knew everything, and most of it wasn't true — by morning the story going round blamed some other girl entirely, over a harvest-queen contest that had never happened, and everyone believed it without checking, because that's how Amble's rumours had always worked and none of us had thought to question it before.
+Skylar went straight home and got into bed still smelling of smoke, which fooled nobody in that house. Her brother knew. Her sister knew. And everybody's little brother, it turned out, talked to everybody else's. Moss got it from his before the morning was out: Skylar had burnt the whole shed down, because she was angry, because she hadn't won the beauty pageant.
 
-Fenwick wasn't with us either. In all the scrambling, nobody thought to check where he'd got to. Moss, Anders, and Caspian made it back to the cubby and spent an hour failing to invent a version of the night where we hadn't been there. A bear. Somebody's escaped goat. Nothing we came up with would have survived contact with our own parents the next morning, and none of it needed to. Every lie held. Every single one of us got away with it completely.
+"That doesn't sound like Skylar," Moss said.
+
+"Her own brother told me," his brother said, "so it must be true."
+
+There hadn't been a pageant. They had the right girl and the wrong reason, and it went round with all the other stories, and nobody could tell which ones had landed where they belonged.
+
+Fenwick hadn't come back with us that night either. In all the scrambling, nobody thought to check where he'd got to. Moss, Anders, and Caspian made it back to the cubby and found Wren there already. She had run faster than any of them, and she wanted to know why the hell anyone would throw a lantern that was worth so much money. They spent an hour failing to invent a version of the night where we hadn't been there. A bear. Somebody's escaped goat. Nothing we came up with would have survived contact with our own parents the next morning, and none of it needed to. Outside Skylar's house, every lie held. As far as the rest of Amble was concerned it was one more rumour, and we got away with it completely.
 
 We didn't know it yet, but that was the last secret we ever kept that didn't matter.
 

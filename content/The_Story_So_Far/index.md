@@ -10,6 +10,8 @@ should be simple. It doesn't stay that way. This is the story of the friends who
 connected short stories, one chapter per session, from the first ordinary afternoon to whatever the
 wider world has waiting for them.
 
+*A note for readers: these stories follow a tabletop game and include some dark moments, including the death of a child, violence against a teenager, a beheading and occasional swearing.*
+
 ## Arc 1: Prelude
 
 Four seasons in the village where they grew up. It starts small and gets complicated fast — a stolen

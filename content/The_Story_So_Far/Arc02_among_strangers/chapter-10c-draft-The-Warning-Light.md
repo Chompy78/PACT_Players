@@ -7,9 +7,9 @@ draft: false
 
 Moss had not slept at all.
 
-He had drunk a bottle of brandy and smoked four cigars the night before, and by the afternoon he was sitting on the end of his bunk, making the dust in the window shaft drift one way and then the other with a twitch of his fingers. He kept doing it. There was nothing behind his eyes. The rest of us had slept most of the day away, and it was afternoon before anyone was properly up.
+He had drunk a bottle of brandy and smoked four cigars two nights before, and by the afternoon he was sitting on the end of his bunk, making the dust in the window shaft drift one way and then the other with a twitch of his fingers. He kept doing it. There was nothing behind his eyes. The rest of us had slept most of the day away, and it was afternoon before anyone was properly up.
 
-The smugglers were due tomorrow night, at about midnight. That left us what remained of today and the whole of tomorrow, which felt like a great deal of time when we said it out loud.
+By the time we got up we had the night of the landing straight. We had this evening and the whole of the next day before the boats were due, around midnight. It felt like a great deal of time when we said it out loud.
 
 Then there was the crate. Peter's people knew Anders hadn't taken it. They also thought he knew who had, and until he told them, the debt was his. Anders asked whether he might be indentured to the gang as well, to pay it off. He could not, not on top of the guild. Indenture to a gang meant being sold, and that was slavery, and Anders decided that was where he drew the line.
 
@@ -47,7 +47,7 @@ Then Slate gave us the job. The merchants wanted the influential people, the one
 
 "Four of us," Caspian said, "are meant to capture twelve people?"
 
-Anders said we'd seen Nessa involved, so we could go down to the shrine and bag her now. Moss asked whether that wouldn't give the whole thing away. It would. Anders asked for more recruits. There were none. Most of these people wouldn't be fighters, Slate said; they lived in the Low Quay for a reason. Caspian said you'd still need thirty people to catch twelve, because they would run. Slate said he was sure we'd find a solution.
+Taking Nessa early would give the sting away, as Moss pointed out when Anders suggested the shrine again. Anders asked Slate for more recruits. There were none. Most of these people wouldn't be fighters, Slate said; they lived in the Low Quay for a reason. Caspian said you'd still need thirty people to catch twelve, because they would run. Slate said he was sure we'd find a solution.
 
 "Manacles," Anders said. "Can we take manacles?"
 
@@ -57,7 +57,7 @@ Anders said we'd seen Nessa involved, so we could go down to the shrine and bag 
 
 "Exactly, Bram," said Moss.
 
-Anders had one more idea, and he was pleased with it. Jory could invite his sister to dinner at the guild, and when she sat down, on went the manacles. Skylar said that got us one person. "Quarter of the way there," Anders said. We could ask Ysolt too. Moss thought taking two of the big players before the night might frighten the rest off altogether. Then we'd invite Nessa on the very night, Anders said, and make it so she couldn't refuse, so she missed the landing and they were one short. He was only nominating something that didn't involve injury, harm, torture or death.
+Anders reckoned Jory could invite his sister to dinner at the guild. We could have the manacles waiting. Skylar said that got us one person. "Quarter of the way there," Anders said. He wanted to ask Ysolt too, until Moss pointed out what two empty places would tell the others. Anders settled for inviting Nessa on the night so she'd miss the landing. Nobody would get hurt, he said.
 
 "It is kidnapping," Moss said.
 
@@ -133,7 +133,7 @@ We went down towards the water to get away from people, and came out on a street
 
 "They're your problem," it said.
 
-Caspian wanted a look at where the signal had come from. It had come from the shrine. It wasn't a lighthouse, though it did the same job. It had a torch that burned all the time, by some old magic, and it stood a good way off along the shore. Caspian said that was where to catch someone, because whoever lit it knew exactly what was going on. Anders asked whether taking someone from the shrine now wouldn't make them jumpy about the landing.
+Caspian looked along the shore to the shrine, where the old torch burned even in daylight. Whoever gave the signal knew when the boats were coming. That was who he wanted to catch. Anders asked whether taking someone from the shrine now wouldn't make them jumpy about the landing.
 
 "When did I say now?" said Caspian. On the night, after they'd signalled. That could get us two.
 
@@ -141,7 +141,7 @@ We went over what we remembered of the landing, leaning on the river wall with t
 
 After five minutes or so the girl went off somewhere. The two boys stayed, sitting on a bollard a little way along and swinging their heels, and every so often one of them leaned over to say something to the other without taking his eyes off us.
 
-Moss wanted us split between the jetty and the back of the shrine, because the signal would give us at least one person to take. The only one down there we didn't know much about was Ysolt. "Ysolt is definitely capable," Moss said. Caspian reminded us that four was the goal. Moss said we should aim higher, given our record, and be happy to settle for four.
+Moss wanted some of us at the jetty and some round the back of the shrine. Ysolt was the one he was wary of. "Ysolt is definitely capable," Moss said. Caspian reminded us that four was the goal. Moss said we should aim higher, given our record, and be happy to settle for four.
 
 Then Moss had his idea. If he turned into something big enough that swam, he said, a long-necked thing from the deep water, he could simply tow a boat away with him.
 
@@ -151,7 +151,7 @@ Then Moss had his idea. If he turned into something big enough that swam, he sai
 
 So Anders went through it, counting it off on his fingers, while the spider sat between the goat's horns and the goat worked at a tuft of something growing out of the wall. Skylar, Bram and he would be at the shrine. "You two jokers," he told Moss and Caspian, would be somewhere in the water. Skylar asked whether she could swap and be down at the waterfront instead. "Please," Caspian said. "We need one sensible person at the shrine."
 
-The light was the cue. When it showed, the water team would take a boat, and the shrine team would take whoever came out of the shrine, manacle them and walk them back to the guild. There were three boats, but we only needed one. If the others came to help, Skylar said, Moss could eat them. Moss said he'd put a hole in two and tow the third.
+When the light showed, those at the shrine would manacle whoever came out. Down at the jetty we'd only need one of the three boats. If the others came to help, Skylar said, Moss could eat them. Moss said he'd put a hole in two and tow the third.
 
 Last time there had been twenty minutes or half an hour between the light and the boats. Anders could send a message by thought to someone a mile off, while Skylar's barely carried across a street, so Anders would be the one to tell the water team when people were leaving the shrine. If anyone tried to stop us, we were allowed to punch them. We were not allowed to kill them.
 
@@ -267,7 +267,7 @@ Then she turned to Caspian. "I believe you've heard from your little tiefling fr
 
 Caspian had heard Wren's warning along with the rest of us, a few days before, but nobody had told him it was him, and it showed on his face. "Pardon?" he said. "What? Sorry?"
 
-Odalys explained it. Anyone who wanted to do something to a guild member had to get her authorisation first, because there was an understanding with the guild. When she authorised it, she had to tell Slate. Slate had received the notice. It wasn't necessarily an assassination. It could be any sort of contract.
+Odalys explained it. Anyone who wanted to do something to a guild member had to get her authorisation first, because there was an understanding with the guild. When she authorised it, she had to tell Slate. Slate had received the notice, and he had already told us that something had been authorised. It wasn't necessarily an assassination. It could be any sort of contract.
 
 "I suspect we can figure out who," Moss said.
 
@@ -501,6 +501,6 @@ We agreed.
 
 "Goodbye, Caspian."
 
-At the door he remembered, aloud, that he had some cleaning work to do in the stores. Three days this week, he believed. Slate said he would leave him to sort that out with whoever it was, and did not look up.
+At the door Anders remembered, aloud, that he had some cleaning work to do in the stores. Three days this week, he believed. Slate said he would leave him to sort that out with whoever it was, and did not look up.
 
 We have thought about that meeting a good deal since. Slate was upset with us in the dry, professional way of a man who has written the same report on you before and expects to write it again, and who would very much like the next one to be somebody else's job. We went out into the yard and stood in the sun, and nobody said a word about the shrine. We had agreed not to.

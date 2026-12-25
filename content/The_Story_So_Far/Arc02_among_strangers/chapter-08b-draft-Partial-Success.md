@@ -99,7 +99,7 @@ Nobody offered to lend us a spear.
 
 We walked out to the Ropewalks in the rain. Caspian asked whether we were going to hit the place right away, or wait, or watch first. The contract said it could be done whenever we liked, at the discretion of the members. We didn't know how many people the woman at the tannery had, and we'd rather count them before we met them. So it was settled: watch first.
 
-Caspian took a crowbar from the stores, on the principle that a door was probably involved. Nobody asked what had happened to the last team's crowbar. Someone else offered a grappling hook, and nobody wanted it. Someone joked that we already had a portable ram, or a goat. Moss said that if it came to it he could become an elk and run the door down, and we all thought that was a wonderful idea. It was, in fact, a very poor one, and we'd find that out in a couple of hours.
+Caspian took a crowbar from the stores, on the principle that a door was probably involved. Nobody asked what had happened to the last team's crowbar. Someone else offered a grappling hook, and nobody wanted it. Someone joked that we already had a portable ram, or a goat. Moss said that if it came to it he could become an elk and run the door down, and we all thought that was a wonderful idea. It was, in fact, a very poor one.
 
 The Ropewalks are long, low and dirty: rope sheds, drying lines, things hung out that ought to have been kept indoors. Strangers get watched there. We got watched more. A few people picked us out within minutes, and most of them were looking at Moss and Brambleback, who were already known here.
 
@@ -163,7 +163,7 @@ Everything after that happened quickly and out of order, and we can only give it
 
 Caspian went for the door. It wouldn't open. It was barred, or locked, or both. He dropped his shield arm and started digging out his crowbar.
 
-Moss was watching the boy. The boy was nowhere near the door. He was down the street, still beside Fenwick, and he had done nothing. He hadn't touched anybody. In one breath Moss decided he was a danger to us, and he was wrong, and he sent the goat back down the street.
+Moss was watching the boy. The boy was nowhere near the door. He was down the street, still beside Fenwick, and he had done nothing. He hadn't touched anybody. In one breath Moss decided he was a danger to us, and he was wrong, and he sent the goat back down the street. He told Brambleback not to kill, and didn't know himself whether a goat could be told that.
 
 It didn't take long to happen and it doesn't take long to tell. Brambleback went in as he always does. The boy was against a wall, and then he was on the ground, and he made a sound. Fenwick was already on his knees beside him with his kit out before any of us understood what we'd heard. We all thought the child was dying. For some time afterwards, we believed he had.
 
@@ -257,7 +257,7 @@ There were six prisoners in the cellar, chained to the wall and drugged. Two of 
 
 Caspian tried to hold the entrance. He called up vines across the opening and they held for a moment, and the first people to reach them cursed and tore through. There were so many of them. Afterwards we heard there had been about two hundred of them. Maybe that's high. We weren't in a position to count. Some of them weren't villagers at all. There were fighters among them who knew exactly what they were doing, and who'd been around long enough to know all our tricks and a few we hadn't thought of. Skylar worked out afterwards that some of them were the Ropewalks' own fighters. The place had more friends than we'd counted.
 
-Anders chained himself to the wall and tried to look unconscious. They saw him at once. Moss tried to become something small and go somewhere high. It made no difference. Fenwick, who'd been holding one last piece of cleverness, let it go and stood in the light as himself. He said it was all right, that it was just him, and that we should go. Then the mob got to us, and none of us were in a state to stop it.
+Anders chained himself to the wall and tried to look unconscious. They saw him at once. Caspian turned himself into a small monkey and went up high to hide. Moss tried a frog. It made no difference. Fenwick, who'd been holding one last piece of cleverness, let it go and stood in the light as himself. He said it was all right, that it was just him, and that we should go. Then the mob got to us, and none of us were in a state to stop it.
 
 We didn't use anything that would kill. Not even at the end. That was the one decision we made together, without discussing it.
 
@@ -278,6 +278,8 @@ She put the cloak on his desk and unwrapped it.
 "So this is the woman we were supposed to get," she said.
 
 It wasn't until she'd got away that she understood the others hadn't followed her out. There'd been two hundred of them, she said, and she wasn't going to go back through that on her own. She'd come to find someone who could.
+
+Slate rang a bell. Someone came in, and he muttered something to them, and they went rushing out.
 
 Slate looked at the desk for a long time.
 

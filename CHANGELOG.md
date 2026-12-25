@@ -3,6 +3,7 @@
 > One line per change/session, **newest first**. *Why* lives in `DECISIONS.md`. Not backfilled past
 > 2026-07-21 — this repo's prior history is better read via `git log` than reconstructed here.
 
+- **2026-12-25 · Story revisions (Claude Code, John's request; source amble-story)** — Chapters 1-10c and Side Tale 1 republished with the 2 and 24 December revisions; reader content note added to The Story So Far.
 - **2026-12-09 · Unstick sweep (Claude Code helper from home-server-setup, John's request 9 Dec)** — `TASKS.md`: the Kingdom of Halden flip moved to Done (the page went live 2026-09-22 and both reciprocal links exist). No site content changed; not pushed.
 - **2026-10-20 · Downtime: party projects** — the longer-projects paragraph now lists seven things the whole party can do together over several breaks (John, K1). No numbers on the players' page.
 - **2026-10-20 · Downtime: the Landing deed is one break only** — `Getting_Started/Downtime.md`'s longer-projects paragraph now says the Stoneharbour Landing deed has to be done in a single break between chapters (John, J1 #15).
