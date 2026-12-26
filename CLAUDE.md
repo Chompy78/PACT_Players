@@ -5,10 +5,14 @@
 Players can easily find what their characters have learned, up to the latest session, with nothing given away
 early.
 
-**Project level: Open.** The four action levels in John's "Autogoal risk levels" page apply as they are.
+**Project level: Open.** The four action levels apply as they are. The levels are explained on the Autogoal
+risk levels page in the home-server-setup project.
 
-Every task and plan is checked against this goal. Work that does not move it is flagged to park or drop.
-Agreed by John, 26 December 2026.
+Action levels: 1 just do it, 2 do it and tell John, 3 ready for John's yes, 4 John does it. The stricter of
+the action level and the project level wins.
+
+Check every task, plan and decision brief against this goal. Flag work that does not help reach it, so John
+can park or drop it. Agreed by John, 26 December 2026.
 
 ## Purpose
 
