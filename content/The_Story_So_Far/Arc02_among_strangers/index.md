@@ -125,3 +125,23 @@ and cigars, or six hundred gold. Moss owns up to taking it, and the goods are go
 land on the next shipment, tomorrow night, and Slate tells the party to seize them, with no killing.
 
 [[The_Story_So_Far/Arc02_among_strangers/chapter-10b-draft-Tea-Leaves|Read Chapter 10b — Tea Leaves]]
+
+## Chapter 11 — Six Slivers
+
+**Chapter 11 summary.** Anders serves out his punishment in the guild stables, and the months go by until the
+party have been in Stoneharbour the best part of two years and the annual fair comes round. Fenwick takes on Big
+Ansel in the sparring ring, and they find Old Sabine unable to mend her own nets. Aveline, the memory seller,
+hints that Sabine could learn again, and that the party are soon to be bought. A protest at the guild's
+recruiting stall ends with Moss carrying Toby home as a great cat. Fenwick, Moss and Anders try Odalys Praed's
+new recipe to earn six slivers, and Sabine mends again.
+
+[[The_Story_So_Far/Arc02_among_strangers/chapter-11-draft-Six-Slivers|Read Chapter 11 — Six Slivers]]
+
+## Chapter 12 — Team Big Fen
+
+**Chapter 12 summary.** An invitation takes the party to Odalys Praed's fighting ring, but first Dela makes them
+apologise to Nessa. In the ring they beat four dire dogs to a bored crowd, then lose to Jory, Nessa, Ysolt and
+Jory's mate. A few days later Slate tells them their contracts have been bought by Serane, Jory's among them.
+Wren chooses to come too, and they walk out of Stoneharbour for Fordwater, owing more than when they arrived.
+
+[[The_Story_So_Far/Arc02_among_strangers/chapter-12-draft-Team-Big-Fen|Read Chapter 12 — Team Big Fen]]

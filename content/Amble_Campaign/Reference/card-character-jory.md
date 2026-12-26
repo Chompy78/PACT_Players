@@ -13,7 +13,7 @@ The published pages do not record what species Jory is. If you are asked, the ho
 
 **Home:** Stoneharbour.
 
-In Chapter 7 the party come to his home, wrongly accusing him; Caspian forces the door, grapples him down and manacles him, and his sister Nessa becomes a ward of Dela's household.
+In Chapter 7 the party come to his home over goods stolen from a warehouse, which he had taken; Caspian forces the door, grapples him down and manacles him, and his sister Nessa becomes a ward of Dela's household.
 
 In Chapter 8 he is indentured to the Guild like the rest of the party, with a bunk in a different barracks from Caspian's.
 

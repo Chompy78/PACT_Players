@@ -49,10 +49,12 @@ Growing up in Amble — four seasons, and the people who filled them.
 - [[Amble_Campaign/Reference/card-chapter-08|Chapter 8 — Unsafe Alone]]
 - [[Amble_Campaign/Reference/card-chapter-08b|Chapter 8b — Partial Success]]
 - [[Amble_Campaign/Reference/card-chapter-09|Chapter 9 — Watch and Learn]]
-- [[Amble_Campaign/Reference/card-chapter-09|Chapter 9 — Watch and Learn]]
+- [[Amble_Campaign/Reference/card-chapter-side-01|Side Tale 1 — Jory's Team]]
 - [[Amble_Campaign/Reference/card-chapter-10a|Chapter 10a — The Landing]]
 - [[Amble_Campaign/Reference/card-chapter-10b|Chapter 10b — Tea Leaves]]
 - [[Amble_Campaign/Reference/card-chapter-10c|Chapter 10c — The Warning Light]]
+- [[Amble_Campaign/Reference/card-chapter-11|Chapter 11 — Six Slivers]]
+- [[Amble_Campaign/Reference/card-chapter-12|Chapter 12 — Team Big Fen]]
 
 ### Mentors of Amble
 
@@ -92,6 +94,8 @@ Where the party go after Amble. These pages cover who people are, not what happe
 
 The town's own authorities, separate from the Guild.
 
+- [[Amble_Campaign/Reference/card-character-aveline|Aveline]]
+- [[Amble_Campaign/Reference/card-character-big-ansel|Big Ansel]]
 - [[Amble_Campaign/Reference/card-character-blake|Blake]]
 - [[Amble_Campaign/Reference/card-character-halvard-stroud|Halvard Stroud]]
 - [[Amble_Campaign/Reference/card-character-hesk|Hesk]]

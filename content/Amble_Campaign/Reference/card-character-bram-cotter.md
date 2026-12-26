@@ -17,7 +17,7 @@ Bram is not a halfling, a gnome, a goliath, an elf or an aasimar.
 
 His father is a drunk who mistreats him in public. Bram absorbs it and says nothing.
 
-Bram Cotter is 10 years old in Chapter 1. Bram Cotter is 15 years old in Chapter 3. Bram Cotter is 17 years old in Chapter 4.
+Bram Cotter is 9 years old in Chapter 1. Bram Cotter is 15 years old in Chapter 3. Bram Cotter is 17 years old in Chapter 4.
 
 In Chapter 1 he starts a fight with Wren over his grandfather's stolen wooden charm, and by the end he thanks Archer and offers the group help if they ever need it.
 

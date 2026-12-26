@@ -35,3 +35,8 @@ They signed the contract and walked out of Amble under guild escort, bound for S
 - [[The_Story_So_Far/Arc02_among_strangers/chapter-08b-draft-Partial-Success|Chapter 8b: Partial Success]]
 - [[The_Story_So_Far/Arc02_among_strangers/chapter-09-draft-Watch-and-Learn|Chapter 9: Watch and Learn]]
 - [[The_Story_So_Far/Arc02_among_strangers/side-tale-01-draft-Jorys-Team|Side Tale 1: Jory's Team]]
+- [[The_Story_So_Far/Arc02_among_strangers/chapter-10a-draft-The-Landing|Chapter 10a: The Landing]]
+- [[The_Story_So_Far/Arc02_among_strangers/chapter-10b-draft-Tea-Leaves|Chapter 10b: Tea Leaves]]
+- [[The_Story_So_Far/Arc02_among_strangers/chapter-10c-draft-The-Warning-Light|Chapter 10c: The Warning Light]]
+- [[The_Story_So_Far/Arc02_among_strangers/chapter-11-draft-Six-Slivers|Chapter 11: Six Slivers]]
+- [[The_Story_So_Far/Arc02_among_strangers/chapter-12-draft-Team-Big-Fen|Chapter 12: Team Big Fen]]

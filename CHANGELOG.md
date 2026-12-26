@@ -3,6 +3,7 @@
 > One line per change/session, **newest first**. *Why* lives in `DECISIONS.md`. Not backfilled past
 > 2026-07-21 — this repo's prior history is better read via `git log` than reconstructed here.
 
+- **2026-12-27 · Chapters 11 and 12 published with their cards (Claude Code, John's ruling AG2; source amble-story)** — also the Side Tale 1, Aveline and Big Ansel cards, earlier card corrections, and Chapters 10a-10c added to the main contents page.
 - 2026-12-26 (Claude Code from home-server-setup, John's request in chat): goal block in `CLAUDE.md` reworded after the AGY and Codex reviews (one-line level key, clearer closing line); no goal changed.
 - **2026-12-25 · Slivers wording and a score (Claude Code, John's rulings; source amble-story)** — Chapters 6, 7 and 8b republished.
 - **2026-12-25 · Story consistency fixes (Claude Code, John's rulings; source amble-story)** — Chapters 5-8b, 10b, 10c and Side Tale 1 republished; one picture removed from Chapter 8.
